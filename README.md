@@ -18,19 +18,24 @@ Items come in four rarities: Common (grey), Rare (blue), Epic (purple) and Legen
 
 Big random floors with torches, hidden spike traps and healing shrines. A minimap in the top-right corner shows where you are. Slimes, cave bats, skeletons, venom spiders, orc brutes and wraiths get tougher the deeper you go. Every fifth floor an Ember Demon guards the stairs.
 
-Sword swings, arrows, magic bolts, particles and sound effects are all made in code.
+Real-time combat: click an enemy and your hero walks to it and keeps attacking on its own. Walking is smooth, step by step, with a walk animation. A chiptune soundtrack plays in the background, and it changes to a faster theme on boss floors.
+
+Sword swings, arrows, magic bolts, particles, sound effects and music are all made in code.
 
 ## Controls
 
 | Key | Action |
 | --- | --- |
-| WASD / Arrow keys / click | Move, walk into an enemy to attack |
-| F or click an enemy | Shoot (Archer and Mage) |
-| Space | Wait one turn |
+| Click an enemy | Auto attack (walks closer if out of range) |
+| Click the ground | Walk there |
+| WASD / Arrow keys | Move |
+| F | Target the nearest enemy |
+| Space / Esc / right click | Stop |
 | 1-9, 0 or click | Use or equip an item from the bag |
 | Shift + click | Drop an item |
 | Tab | Show or hide the minimap |
 | M | Sound on or off |
+| N | Music on or off |
 | R / Esc | Restart / new hero after death |
 
 Made by Ahmet Allahverdiyev. Pure HTML5 canvas, Web Audio and JavaScript, no libraries.
