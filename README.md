@@ -1,41 +1,40 @@
-# RUNEVEIL
+# Runeveil
 
-A pixel art dungeon RPG that runs in the browser.
+A real-time pixel-art dungeon RPG that runs in your browser. Single HTML file, no install, no libraries.
 
-**Play it here: https://axmedooo.github.io/runeveil/**
+**Play now: https://axmedooo.github.io/runeveil/**
 
-Create your hero, pick a class and an outfit, then descend floor by floor into the cursed depths of Runeveil. Every fight makes you stronger: monsters give XP, and each level up raises your HP, attack and defense. Defeated enemies and treasure chests drop weapons, armor, potions and gold.
+## Features
 
-## Heroes
-
-Type your hero's name and choose one of 8 outfits. Pick a class: the Knight fights up close with extra HP and defense, the Archer shoots arrows from 5 tiles away, and the Mage fires magic bolts with high damage but low HP.
-
-## Loot
-
-Items come in four rarities: Common (grey), Rare (blue), Epic (purple) and Legendary (gold). Legendary gear has its own names, like Emberfang, Starfall and the Runeveil Blade.
-
-## Dungeon
-
-Big random floors with torches, hidden spike traps and healing shrines. A minimap in the top-right corner shows where you are. Slimes, cave bats, skeletons, venom spiders, orc brutes and wraiths get tougher the deeper you go. Every fifth floor an Ember Demon guards the stairs.
-
-Real-time combat: click an enemy and your hero walks to it and keeps attacking on its own. Walking is smooth, step by step, with a walk animation. A chiptune soundtrack plays in the background, and it changes to a faster theme on boss floors.
-
-Sword swings, arrows, magic bolts, particles, sound effects and music are all made in code.
+- **Hero creator**: name, 8 outfits, 3 classes (Knight, Archer, Mage)
+- **Village hub**: Merchant (buy/sell), Smith (upgrade weapon and armor up to +10), Sage (quests), healing fountain, waypoint portal
+- **Skills with mana**: 3 per class on Q / E / R
+  - Knight: Cleave, Shield Bash (stun), War Cry
+  - Archer: Multishot, Venom Arrow, Arrow Rain
+  - Mage: Fireball, Frost Nova, Mend
+- **Perks**: pick 1 of 3 on every level-up (crit, lifesteal, attack speed, dodge, regen and more)
+- **4 biomes** with their own enemies, music and effects: Cursed Crypt, Frozen Depths, Inferno Halls, The Void
+- **Bosses** every 5 floors (they summon minions), **elite** enemies with special traits, ranged enemies, mimic chests
+- **Loot**: weapons, armor, rings and amulets with random stats, health and mana potions, scrolls
+- **Quests**: kill, elite, floor and boss quests with gold and XP rewards
+- **Waypoints**: return to floors 1, 6, 11, ... from the village portal
+- **Auto-save** and CONTINUE button, **16 achievements**, character sheet
+- Chiptune music per area, sound effects, smooth movement, minimap
 
 ## Controls
 
 | Key | Action |
 | --- | --- |
-| Click an enemy | Auto attack (walks closer if out of range) |
-| Click the ground | Walk there |
-| WASD / Arrow keys | Move |
-| F | Target the nearest enemy |
-| Space / Esc / right click | Stop |
-| 1-9, 0 or click | Use or equip an item from the bag |
-| Shift + click | Drop an item |
-| Tab | Show or hide the minimap |
-| M | Sound on or off |
-| N | Music on or off |
-| R / Esc | Restart / new hero after death |
+| Click | Walk / attack / talk |
+| Q E R | Skills |
+| F | Target nearest enemy |
+| H / G | Health / mana potion |
+| 1-9, 0 | Use bag item |
+| Shift + click | Drop bag item |
+| C | Character sheet |
+| Tab | Big map |
+| Space | Stop |
+| M / N | Sound / music |
+| R / Esc | After death: respawn / title |
 
-Made by Ahmet Allahverdiyev. Pure HTML5 canvas, Web Audio and JavaScript, no libraries.
+Made by Ahmet Allahverdiyev.
