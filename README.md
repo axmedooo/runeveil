@@ -31,9 +31,10 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 - **The wilds around the village**: walk out of the 4 village gates to reach 4 new outdoor areas, each with its own creatures and a champion:
   - **Goldfield Meadows** (east, Lv 1-3): wheat fields, Field Hoppers, Giant Bees, Living Scarecrows and the **Hive Queen**
   - **Whisperwood** (west, Lv 2-4): a dark forest with Mosslings, Thornback Boars, Timber Wolves and the **Old Rootfather**
-  - **Mirelake Shore** (south, Lv 3-4): a big lake you can fish in, Bog Toads, Mud Crabs, Marsh Leeches and the **Mire King**
+  - **Saltwind Coast** (south, Lv 3-4): a wide sandy beach along the sea at the bottom of the map, with a fishing dock, a lighthouse, a rowboat and a sandcastle. Bog Toads, Mud Crabs, Marsh Leeches and the **Mire King**
+  - **Smugglers' Grotto**: a secret cave under the beach. Look for the glint in the sand west of the dock and dig there to find a hidden stairway. Down below: glowing crystals, an underground pool, the champion **Old Shellback** and the **Smugglers' Hoard** (rare gear, gold and 3 diamonds the first time, new loot every day after that). Finding the hoard gives the title **Grotto Diver**
   - **Old King's Ruins** (north, Lv 5-6): broken pillars, Road Bandits, Bandit Archers, Stone Gargoyles and the **Bandit Chief**
-  - The land is full of places to explore: dirt roads from every gate, a river with wooden bridges, rocky cliffs and two high plateaus (Wolf Ridge and Windmill Hill, each with a ramp), a woodcutter's camp, a farm with a fenced wheat field and haystacks, an old windmill, a paved ruin hall with a stone king statue, a bandit camp, a sandy beach with a fishing dock, tall swaying grass, butterflies, fireflies and lake mist
+  - The land is full of places to explore: dirt roads from every gate, a river with wooden bridges, rocky cliffs and two high plateaus (Wolf Ridge and Windmill Hill, each with a ramp), a woodcutter's camp, a farm with a fenced wheat field and haystacks, an old windmill, a paved ruin hall with a stone king statue, a bandit camp, tall swaying grass, butterflies, fireflies and sea mist
   - **Hidden treasure chests** wait in the wilds, one of them on top of each plateau
   - Creatures come back over time. Champions return a few minutes after they fall and drop rare loot; the first win against each one gives a diamond
   - The village itself stays safe: creatures can't come inside, and only the village heals you
