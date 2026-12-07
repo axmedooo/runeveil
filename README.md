@@ -28,6 +28,15 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 
 ## Features
 
+- **More gear slots**: helmets, boots and necklaces next to your weapon, armor and ring
+- **Armor sets**: Ironclad, Ranger, Archmage and Nightstalker. Wear 2 or 3 pieces of a set (helmet, armor, boots) for bonus DEF, arrow power, spell power, crit or lifesteal
+- **Weapon skills**: Melee, Distance, Magic and Defense level up as you fight. Train them on the **training dummies** next to the Trainer in the village
+- **Your own name**: type your hero name when you create a hero, and rename your hero any time in the character sheet (C)
+- **Titles**: earn titles such as Monster Hunter, Boss Slayer or Vault Breaker and show one above your name (character sheet)
+- **Vault Keys and locked vault chests**: elites and bosses drop keys that open golden vault chests full of treasure
+- **Soul Charm** from the Alchemist: keeps your gold safe when you die
+- Villagers walk around the Market Square and chat, and 4 new outfits (Ember, Ocean, Gold, Night)
+
 - **Animated title screen** and a **Market Square** in the village: shop stalls, a campfire to rest at, lamps, flags and a Gathering Board that shows who is online
 - **Bows and magic staffs for every class**: a staff gives your hero a cloak and wizard hat and shoots magic bolts; a bow adds a quiver of arrows on your back and shoots from 5 tiles
 - Smoother, more detailed pixel art for heroes and creatures
@@ -43,8 +52,8 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 - Levelling takes more effort now, and low-level creatures give less XP
 
 - **Online co-op** for up to 4 players with room codes, party panel, chat bubbles and revive beside your party
-- **Hero creator**: name, 8 outfits, 4 classes (Knight, Archer, Mage, Rogue)
-- **Village hub**: Merchant (buy/sell), Smith (upgrades up to +10), Sage (quests), Tamer (pets), Alchemist, Jeweler, Weaponmaster, Diamond Keeper, Stash, healing fountain, waypoint portal
+- **Hero creator**: name, 12 outfits, 4 classes (Knight, Archer, Mage, Rogue)
+- **Village hub**: Merchant (buy/sell), Trainer (skills), Smith (upgrades up to +10), Sage (quests), Tamer (pets), Alchemist, Jeweler, Weaponmaster, Diamond Keeper, Stash, healing fountain, waypoint portal
 - **Skills with mana**: 3 per class on Q / E / R
   - Knight: Cleave, Shield Bash (stun), War Cry
   - Archer: Multishot, Venom Arrow, Arrow Rain
