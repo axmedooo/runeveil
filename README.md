@@ -28,6 +28,9 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 
 ## Features
 
+- **Fishing**: cast your line at the village pond, wait for the bite and press Space (or click) at the right moment. Catch fish to eat or sell, rare Glowfin and Golden Carp, and even sunken treasure. Your fishing level rises as you catch more
+- **Bestiary** (K): every creature you defeat is recorded with its picture. Every 5 new creatures give a diamond, and defeating 50 of a kind masters it (+5% damage against it)
+- **Daily gift**: open the gift box by the campfire once a day. Days in a row give better gifts, up to 3 diamonds and a rare item on day 7
 - **More gear slots**: helmets, boots and necklaces next to your weapon, armor and ring
 - **Armor sets**: Ironclad, Ranger, Archmage and Nightstalker. Wear 2 or 3 pieces of a set (helmet, armor, boots) for bonus DEF, arrow power, spell power, crit or lifesteal
 - **Weapon skills**: Melee, Distance, Magic and Defense level up as you fight. Train them on the **training dummies** next to the Trainer in the village
@@ -84,9 +87,10 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 | Shift + click | Drop bag item |
 | B / I | Bag |
 | C | Character sheet |
+| K | Bestiary |
 | Tab | Info panel (stats, gear, skills, bag, quests) |
 | V | Big map |
-| Space | Stop |
+| Space | Stop / reel in a fish |
 | Enter | Chat (online) |
 | M / N | Sound / music |
 | R / Esc | After death: respawn / title |
