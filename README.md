@@ -16,7 +16,7 @@ Players connect directly to each other (WebRTC, via the free PeerJS service), so
 
 - **Online co-op** for up to 4 players with room codes, party panel, chat bubbles and revive beside your party
 - **Hero creator**: name, 8 outfits, 4 classes (Knight, Archer, Mage, Rogue)
-- **Village hub**: Merchant (buy/sell), Smith (upgrade weapon and armor up to +10), Sage (quests), healing fountain, waypoint portal
+- **Village hub**: Merchant (buy/sell), Smith (upgrade weapon and armor up to +10), Sage (quests), Tamer (pets), Stash, healing fountain, waypoint portal
 - **Skills with mana**: 3 per class on Q / E / R
   - Knight: Cleave, Shield Bash (stun), War Cry
   - Archer: Multishot, Venom Arrow, Arrow Rain
@@ -28,7 +28,12 @@ Players connect directly to each other (WebRTC, via the free PeerJS service), so
 - **Loot**: weapons, armor, rings and amulets with random stats, health and mana potions, scrolls
 - **Quests**: kill, elite, floor and boss quests with gold and XP rewards
 - **Waypoints**: return to floors 1, 6, 11, ... from the village portal
-- **Auto-save** and CONTINUE button, **16 achievements**, character sheet
+- **Floor curses and blessings**: Blood Moon, Gold Rush, Swarm, Thick Fog, Blessed Ground, Elite Hunt
+- **Treasure Goblins** that run away with loot, catch them within 20 seconds
+- **Pets** from the Tamer: Lucky Cat (collects gold), Wise Owl (+15% XP), Wolf Pup (bites enemies), Fairy (heals)
+- **Shared Stash** in the village: 24 slots for every hero on your device
+- **Phone and tablet support** with touch buttons
+- **Auto-save** and CONTINUE button, **18 achievements**, character sheet
 - Chiptune music per area, sound effects, smooth movement, minimap
 
 ## Controls
