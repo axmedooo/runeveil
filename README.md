@@ -28,6 +28,14 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 
 ## Features
 
+- **The wilds around the village**: walk out of the 4 village gates to reach 4 new outdoor areas, each with its own creatures and a champion:
+  - **Goldfield Meadows** (east, Lv 1-3): wheat fields, Field Hoppers, Giant Bees, Living Scarecrows and the **Hive Queen**
+  - **Whisperwood** (west, Lv 2-4): a dark forest with Mosslings, Thornback Boars, Timber Wolves and the **Old Rootfather**
+  - **Mirelake Shore** (south, Lv 3-4): a big lake you can fish in, Bog Toads, Mud Crabs, Marsh Leeches and the **Mire King**
+  - **Old King's Ruins** (north, Lv 5-6): broken pillars, Road Bandits, Bandit Archers, Stone Gargoyles and the **Bandit Chief**
+  - Creatures come back over time. Champions return a few minutes after they fall and drop rare loot; the first win against each one gives a diamond
+  - The village itself stays safe: creatures can't come inside, and only the village heals you
+  - New titles: **Wildlands Hunter** (defeat 100 wild creatures) and **Warden of the Wilds** (defeat all 4 champions)
 - **Fishing**: cast your line at the village pond, wait for the bite and press Space (or click) at the right moment. Catch fish to eat or sell, rare Glowfin and Golden Carp, and even sunken treasure. Your fishing level rises as you catch more
 - **Bestiary** (K): every creature you defeat is recorded with its picture. Every 5 new creatures give a diamond, and defeating 50 of a kind masters it (+5% damage against it)
 - **Daily gift**: open the gift box by the campfire once a day. Days in a row give better gifts, up to 3 diamonds and a rare item on day 7
