@@ -12,18 +12,37 @@ A real-time pixel-art dungeon RPG that runs in your browser. Single HTML file, n
 
 Players connect directly to each other (WebRTC, via the free PeerJS service), so no account or server is needed. The host's tab runs the world, so the host should keep the game open.
 
+## Bloodline mode
+
+Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your family lives on:
+
+- Every hero belongs to a House. When a hero dies, their gold goes to the family estate.
+- Spend family gold on **estate upgrades** that make every future heir stronger (attack, defense, HP, MP, gold, XP, starting gear, keep waypoints, unlock Mage and Rogue).
+- Then choose one of **3 heirs**, each born with random **traits** (Giant, Tiny, Hawk Eye, Near-Sighted, Swift, Clumsy, Vampiric, Color Blind, Dizzy and more).
+- The tax collector takes half of any family gold you do not spend, so spend wisely.
+- The **family tree** remembers every ancestor and how they fell.
+
 ## Features
+
+- **6 regions** with their own creatures, bosses and music: Cursed Crypt, Fungal Caverns, Frozen Depths, Sunken Temple, Inferno Halls, The Void
+- **50+ creatures**, each with a **level badge** and a health bar above it. Badge color shows the danger: gray easy, white even, orange strong, red deadly
+- Creatures walk, breathe and lunge with attack slashes
+- **Secret rooms** behind cracked walls, with chests that can hold **8 hidden weapons** with special powers
+- **Diamonds**: earned from bosses, Treasure Goblins, elites, secrets, quests, achievements, every 5 levels and diamond crystals. Spend them at the Diamond Keeper on Phoenix Feathers, Legendary Caches, permanent runes and more. Diamonds are shared by all your heroes
+- **New shops**: Alchemist (potions and elixirs), Jeweler (rings), Weaponmaster, and a **Wandering Trader** you may meet in the dungeon
+- **New stats**: Move Speed, Spell Power and Arrow Power on gear, perks, runes and elixirs
+- **Loot cards** show a picture of every item you find
+- Levelling takes more effort now, and low-level creatures give less XP
 
 - **Online co-op** for up to 4 players with room codes, party panel, chat bubbles and revive beside your party
 - **Hero creator**: name, 8 outfits, 4 classes (Knight, Archer, Mage, Rogue)
-- **Village hub**: Merchant (buy/sell), Smith (upgrade weapon and armor up to +10), Sage (quests), Tamer (pets), Stash, healing fountain, waypoint portal
+- **Village hub**: Merchant (buy/sell), Smith (upgrades up to +10), Sage (quests), Tamer (pets), Alchemist, Jeweler, Weaponmaster, Diamond Keeper, Stash, healing fountain, waypoint portal
 - **Skills with mana**: 3 per class on Q / E / R
   - Knight: Cleave, Shield Bash (stun), War Cry
   - Archer: Multishot, Venom Arrow, Arrow Rain
   - Mage: Fireball, Frost Nova, Mend
   - Rogue: Backstab, Smoke Bomb, Shadow Step
 - **Perks**: pick 1 of 3 on every level-up (crit, lifesteal, attack speed, dodge, regen and more)
-- **4 biomes** with their own enemies, music and effects: Cursed Crypt, Frozen Depths, Inferno Halls, The Void
 - **Bosses** every 5 floors (they summon minions), **elite** enemies with special traits, ranged enemies, mimic chests
 - **Loot**: weapons, armor, rings and amulets with random stats, health and mana potions, scrolls
 - **Quests**: kill, elite, floor and boss quests with gold and XP rewards
@@ -33,8 +52,8 @@ Players connect directly to each other (WebRTC, via the free PeerJS service), so
 - **Pets** from the Tamer: Lucky Cat (collects gold), Wise Owl (+15% XP), Wolf Pup (bites enemies), Fairy (heals)
 - **Shared Stash** in the village: 24 slots for every hero on your device
 - **Phone and tablet support** with touch buttons
-- **Auto-save** and CONTINUE button, **18 achievements**, character sheet
-- Chiptune music per area, sound effects, smooth movement, minimap
+- **Auto-save** and CONTINUE button, **19 achievements**, character sheet
+- Different chiptune music for every region, the village, the title screen and bosses, sound effects, smooth movement, minimap
 
 ## Controls
 
@@ -46,8 +65,10 @@ Players connect directly to each other (WebRTC, via the free PeerJS service), so
 | H / G | Health / mana potion |
 | 1-9, 0 | Use bag item |
 | Shift + click | Drop bag item |
+| B / I | Bag |
 | C | Character sheet |
-| Tab | Big map |
+| Tab | Info panel (stats, gear, skills, bag, quests) |
+| V | Big map |
 | Space | Stop |
 | Enter | Chat (online) |
 | M / N | Sound / music |
