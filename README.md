@@ -4,7 +4,11 @@ A real-time pixel-art dungeon RPG that runs in your browser. Single HTML file, n
 
 **Play now: https://axmedooo.github.io/runeveil/**
 
-## Play online with friends
+## Play online
+
+**Public worlds:** pick **PUBLIC** on the title screen. You join an open public world automatically, or open a new one that anyone can join. Meet other players in the Market Square.
+
+**With friends:**
 
 1. One player picks **HOST ONLINE** on the title screen and starts. The game shows a 5-letter room code.
 2. Friends pick **JOIN ONLINE**, type the code and start (up to 4 players).
@@ -23,6 +27,10 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 - The **family tree** remembers every ancestor and how they fell.
 
 ## Features
+
+- **Animated title screen** and a **Market Square** in the village: shop stalls, a campfire to rest at, lamps, flags and a Gathering Board that shows who is online
+- **Bows and magic staffs for every class**: a staff gives your hero a cloak and wizard hat and shoots magic bolts; a bow adds a quiver of arrows on your back and shoots from 5 tiles
+- Smoother, more detailed pixel art for heroes and creatures
 
 - **6 regions** with their own creatures, bosses and music: Cursed Crypt, Fungal Caverns, Frozen Depths, Sunken Temple, Inferno Halls, The Void
 - **50+ creatures**, each with a **level badge** and a health bar above it. Badge color shows the danger: gray easy, white even, orange strong, red deadly
