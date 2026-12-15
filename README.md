@@ -30,6 +30,8 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 
 - **Full screen with crisp pixel art**: the game fills your whole window on computers, tablets and phones, shows more of the world around you, and the button under the map hides the browser too
 - **Install it as an app**: press **INSTALL APP** on the title screen (on iPhone: Share, then Add to Home Screen). It gets its own icon and window, and solo games also work without internet
+- **English and Turkish**: pick your language on the title screen. Players with different languages can play together
+- **A bag with pictures**: your gear and items in boxes, a green arrow on better gear, and a card that compares an item with what you wear
 - **Hero panel**: HP, MP and XP bars with easy-to-read numbers, plus your level, gold, diamonds and location
 - **The Arena**: a gate south of the Market Square. Fight wave after wave of creatures, solo or with your party, with a boss every 5 waves
   - Each wave is as deep as a dungeon floor, and creatures hit harder every wave. How far can you get?
@@ -105,7 +107,7 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 | Q E R | Skills |
 | F | Target nearest enemy |
 | H / G | Health / mana potion |
-| 1-9, 0 | Use bag item |
+| 1-9, 0 | Use bag item (or double-click it in the bag) |
 | Shift + click | Drop bag item |
 | B / I | Bag |
 | C | Character sheet |
