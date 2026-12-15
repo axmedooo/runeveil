@@ -6,19 +6,19 @@ A real-time pixel-art dungeon RPG that runs in your browser. No install needed, 
 
 ## Play online
 
-**Public worlds:** pick **PUBLIC** on the title screen. You join an open public world automatically, or open a new one that anyone can join. Meet other players in the Market Square.
+**Public worlds:** choose **Play online**, then **Open world** on the title screen. You join an open public world automatically, or open a new one that anyone can join. Meet other players in the Market Square.
 
 **With friends:**
 
-1. One player picks **HOST ONLINE** on the title screen and starts. The game shows a 5-letter room code.
-2. Friends pick **JOIN ONLINE**, type the code and start (up to 4 players).
+1. One player chooses **Play online**, then **Open a room**, and starts. The game shows a 5-letter room code.
+2. Friends choose **Play online**, then **Join a friend**, type the code and start (up to 4 players).
 3. The party shares one world: same floors, same enemies, shared XP and loot. Press **Enter** to chat.
 
 Players connect directly to each other (WebRTC, via the free PeerJS service), so no account or server is needed. The host's tab runs the world, so the host should keep the game open.
 
 ## Bloodline mode
 
-Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your family lives on:
+Choose **Bloodline** under Rules when you create a hero. Death is permanent, but your family lives on:
 
 - Every hero belongs to a House. When a hero dies, their gold goes to the family estate.
 - Spend family gold on **estate upgrades** that make every future heir stronger (attack, defense, HP, MP, gold, XP, starting gear, keep waypoints, unlock Mage and Rogue).
@@ -28,8 +28,19 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 
 ## Features
 
+- **A world twice as big**: four new regions wait past the old borders, with 12 new creatures and 4 new champions
+  - **Emerald Jungle** (across the long bridge, Lv 7-8), **Frostpeak Slopes** (north-east, Lv 9-10), **Sunscorch Desert** (east, Lv 10-11) and **Cinder Wastes** (south-east, Lv 13-14)
+  - Landmarks to find: a jungle temple, a hot spring that heals you, an igloo, a pyramid, an oasis and a volcano
+  - **Travel stones**: touch a stone once, then travel between all the stones you know
+  - **World map**: click the small map to see every region and the stones you have found
+  - Far treasure chests fill up again every day
+  - New titles: **World Explorer** and **Lord of the Wilds**
+- **Horses**: buy one of 4 horses at the village stable for 250 gold. It is almost twice as fast outdoors. You ride and get off by yourself, no extra key
+- **Day and night** with lamplight and moonlight, and weather that fits each region: rain, snow, sand and ash
+- **11 new pieces of music**: the regions, the night, the arena and the title screen have their own songs, with wind, rain, waves and birds around you
+- **A new title screen** with a painted night scene and a simple menu
 - **Full screen with crisp pixel art**: the game fills your whole window on computers, tablets and phones, shows more of the world around you, and the button under the map hides the browser too
-- **Install it as an app**: press **INSTALL APP** on the title screen (on iPhone: Share, then Add to Home Screen). It gets its own icon and window, and solo games also work without internet
+- **Install it as an app**: press **Install the app** on the title screen (on iPhone: Share, then Add to Home Screen). It gets its own icon and window, and solo games also work without internet
 - **English and Turkish**: pick your language on the title screen. Players with different languages can play together
 - **A bag with pictures**: your gear and items in boxes, a green arrow on better gear, and a card that compares an item with what you wear
 - **Hero panel**: HP, MP and XP bars with easy-to-read numbers, plus your level, gold, diamonds and location
@@ -96,7 +107,7 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 - **Pets** from the Tamer: Lucky Cat (collects gold), Wise Owl (+15% XP), Wolf Pup (bites enemies), Fairy (heals)
 - **Shared Stash** in the village: 24 slots for every hero on your device
 - **Phone and tablet support** with touch buttons
-- **Auto-save** and CONTINUE button, **22 achievements**, character sheet
+- **Auto-save** and a Continue button, **22 achievements**, character sheet
 - Different chiptune music for every region, the village, the title screen and bosses, sound effects, smooth movement, minimap
 
 ## Controls
