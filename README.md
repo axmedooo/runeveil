@@ -28,6 +28,14 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 
 ## Features
 
+- **The Arena**: a gate south of the Market Square. Fight wave after wave of creatures, solo or with your party, with a boss every 5 waves
+  - Each wave is as deep as a dungeon floor, and creatures hit harder every wave. How far can you get?
+  - After each wave the gate opens for 8 seconds: leave with your whole prize, or stay for more. If you fall, you keep half of the gold and materials
+  - Falling in the arena never costs your own gold or your hero's life, even in Bloodline mode. With friends, you rise again when your party clears the wave
+  - Every 10 cleared waves unlock a new starting wave. The first time past each boss wave gives 2 diamonds
+  - New titles: **Gladiator** (wave 10) and **Arena Champion** (wave 30)
+- **Boss attacks**: every dungeon boss has its own big attack. Red tiles show where it will land, so move out in time, or stun or freeze the boss to stop it
+- **Crafting at the Smith**: creatures, bosses, fish and the arena give 9 kinds of materials. Choose the item type, region, quality and armor set, and the Smith forges it. Masterwork items can turn out Legendary
 - **The wilds around the village**: walk out of the 4 village gates to reach 4 new outdoor areas, each with its own creatures and a champion:
   - **Goldfield Meadows** (east, Lv 1-3): wheat fields, Field Hoppers, Giant Bees, Living Scarecrows and the **Hive Queen**
   - **Whisperwood** (west, Lv 2-4): a dark forest with Mosslings, Thornback Boars, Timber Wolves and the **Old Rootfather**
@@ -83,7 +91,7 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 - **Pets** from the Tamer: Lucky Cat (collects gold), Wise Owl (+15% XP), Wolf Pup (bites enemies), Fairy (heals)
 - **Shared Stash** in the village: 24 slots for every hero on your device
 - **Phone and tablet support** with touch buttons
-- **Auto-save** and CONTINUE button, **19 achievements**, character sheet
+- **Auto-save** and CONTINUE button, **22 achievements**, character sheet
 - Different chiptune music for every region, the village, the title screen and bosses, sound effects, smooth movement, minimap
 
 ## Controls
