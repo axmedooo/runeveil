@@ -1,6 +1,6 @@
 # Runeveil
 
-A real-time pixel-art dungeon RPG that runs in your browser. Single HTML file, no install, no libraries.
+A real-time pixel-art dungeon RPG that runs in your browser. No install needed, but you can add it to your device as an app.
 
 **Play now: https://axmedooo.github.io/runeveil/**
 
@@ -28,7 +28,8 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 
 ## Features
 
-- **Full screen with smooth graphics**: the game fills your whole window on computers, tablets and phones, and the button under the map hides the browser too. Heroes, creatures and tiles are drawn smooth and sharp, with clear lettering
+- **Full screen with crisp pixel art**: the game fills your whole window on computers, tablets and phones, shows more of the world around you, and the button under the map hides the browser too
+- **Install it as an app**: press **INSTALL APP** on the title screen (on iPhone: Share, then Add to Home Screen). It gets its own icon and window, and solo games also work without internet
 - **Hero panel**: HP, MP and XP bars with easy-to-read numbers, plus your level, gold, diamonds and location
 - **The Arena**: a gate south of the Market Square. Fight wave after wave of creatures, solo or with your party, with a boss every 5 waves
   - Each wave is as deep as a dungeon floor, and creatures hit harder every wave. How far can you get?
