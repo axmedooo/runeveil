@@ -28,7 +28,7 @@ Choose **Bloodline** under Rules when you create a hero. Death is permanent, but
 
 ## Features
 
-- **A world twice as big**: four new regions wait past the old borders, with 12 new creatures and 4 new champions
+- **A world more than twice as big**: four new regions wait past the old borders, with 12 new creatures and 4 new champions
   - **Emerald Jungle** (across the long bridge, Lv 7-8), **Frostpeak Slopes** (north-east, Lv 9-10), **Sunscorch Desert** (east, Lv 10-11) and **Cinder Wastes** (south-east, Lv 13-14)
   - Landmarks to find: a jungle temple, a hot spring that heals you, an igloo, a pyramid, an oasis and a volcano
   - **Travel stones**: touch a stone once, then travel between all the stones you know
