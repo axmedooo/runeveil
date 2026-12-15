@@ -28,6 +28,8 @@ Pick **BLOODLINE** under RULES on the title screen. Death is permanent, but your
 
 ## Features
 
+- **Full screen with smooth graphics**: the game fills your whole window on computers, tablets and phones, and the button under the map hides the browser too. Heroes, creatures and tiles are drawn smooth and sharp, with clear lettering
+- **Hero panel**: HP, MP and XP bars with easy-to-read numbers, plus your level, gold, diamonds and location
 - **The Arena**: a gate south of the Market Square. Fight wave after wave of creatures, solo or with your party, with a boss every 5 waves
   - Each wave is as deep as a dungeon floor, and creatures hit harder every wave. How far can you get?
   - After each wave the gate opens for 8 seconds: leave with your whole prize, or stay for more. If you fall, you keep half of the gold and materials
