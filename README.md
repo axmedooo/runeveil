@@ -28,6 +28,17 @@ Choose **Bloodline** under Rules when you create a hero. Death is permanent, but
 
 ## Features
 
+- **Three high level regions** in the far east: Blightmire (Lv 16-17), Stormreach (Lv 19-20) and Starfall Crater (Lv 23-24), with 12 new creatures, landmarks, weather and music
+- **You choose what to take**: walking over an item leaves it there. Press T, click it, or use the list at the side. Coins and diamonds are still collected. Auto pick up can be turned on in the bag
+- **Put things where you want**: choose a tile, or pull an item out of the bag with the mouse. Things on the ground fade away after a while
+- **Rarer loot**: about one creature in ten drops an item. Crafting, upgrades and good gear cost more
+- **Potions in the corner**: small, medium and large, one press to drink, 100 of each kind at most
+- **Powers (Tab)**: sword, bow, magic, dagger, defense, mana and health grow when you use them. Train in the village yard
+- **Worn gear is visible** on your hero, also for your friends online
+- **Bigger Market Square** with 11 buildings and a campfire circle where you recover. Goods stand on shelves with price tags
+- **Storehouse** with 40 places: what you store stands on the shelves
+- **Bags** from 10 to 30 slots, 16 new weapons, 4 new armors, 3 new sets, 3 elixirs and 2 meals
+- **Trophies** in bronze, silver and gold, with 26 new long-term goals
 - **Choose your look**: play as a boy, a girl or a girl with a headscarf, each in 12 outfits. You can change the look later on the character sheet (C)
 - **A real market**: 8 shop buildings around a bigger Market Square, with pictures of all goods, a comparison with what you wear, and a -30% deal in most shops
   - New shops: the **Armorer** (armor, helmets, boots) and the **Cook** (5 meals that heal or strengthen you)
