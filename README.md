@@ -28,6 +28,12 @@ Choose **Bloodline** under Rules when you create a hero. Death is permanent, but
 
 ## Features
 
+- **Choose your look**: play as a boy, a girl or a girl with a headscarf, each in 12 outfits. You can change the look later on the character sheet (C)
+- **A real market**: 8 shop buildings around a bigger Market Square, with pictures of all goods, a comparison with what you wear, and a -30% deal in most shops
+  - New shops: the **Armorer** (armor, helmets, boots) and the **Cook** (5 meals that heal or strengthen you)
+  - **Trade House**: sell anything, sell all common gear at once, sell materials, or buy back what you sold
+  - Every shop buys too, and special shops pay 25% more for their own kind of goods
+  - Nothing you like? Pay a little gold and the shop brings new goods
 - **A world more than twice as big**: four new regions wait past the old borders, with 12 new creatures and 4 new champions
   - **Emerald Jungle** (across the long bridge, Lv 7-8), **Frostpeak Slopes** (north-east, Lv 9-10), **Sunscorch Desert** (east, Lv 10-11) and **Cinder Wastes** (south-east, Lv 13-14)
   - Landmarks to find: a jungle temple, a hot spring that heals you, an igloo, a pyramid, an oasis and a volcano
@@ -90,7 +96,7 @@ Choose **Bloodline** under Rules when you create a hero. Death is permanent, but
 - Levelling takes more effort now, and low-level creatures give less XP
 
 - **Online co-op** for up to 4 players with room codes, party panel, chat bubbles and revive beside your party
-- **Hero creator**: name, 12 outfits, 4 classes (Knight, Archer, Mage, Rogue)
+- **Hero creator**: name, 3 looks, 12 outfits, 4 classes (Knight, Archer, Mage, Rogue)
 - **Village hub**: Merchant (buy/sell), Trainer (skills), Smith (upgrades up to +10), Sage (quests), Tamer (pets), Alchemist, Jeweler, Weaponmaster, Diamond Keeper, Stash, healing fountain, waypoint portal
 - **Skills with mana**: 3 per class on Q / E / R
   - Knight: Cleave, Shield Bash (stun), War Cry
