@@ -28,6 +28,10 @@ Choose **Bloodline** under Rules when you create a hero. Death is permanent, but
 
 ## Features
 
+- **Every creature has its own power**: 21 powers such as pounce, web, burrow, hard shell, rage, theft and splitting. Red tiles warn you first. The bestiary (K) explains each one
+- **A world 45% bigger**: Amber Valley (Lv 8-9) with the village Amberton, Glowcap Hollow (Lv 14-15) and the Dragon Coast (Lv 27-28), with 12 new creatures, landmarks and 3 songs
+- **More life**: travelers on the roads, traders at the camps, deer, butterflies, fireflies, leaping fish and flocks of birds
+- **Goals (G)**: weekly goals, mastery of 14 regions, 5 world tiers and 55 trophies
 - **Three high level regions** in the far east: Blightmire (Lv 16-17), Stormreach (Lv 19-20) and Starfall Crater (Lv 23-24), with 12 new creatures, landmarks, weather and music
 - **You choose what to take**: walking over an item leaves it there. Press T, click it, or use the list at the side. Coins and diamonds are still collected. Auto pick up can be turned on in the bag
 - **Put things where you want**: choose a tile, or pull an item out of the bag with the mouse. Things on the ground fade away after a while
