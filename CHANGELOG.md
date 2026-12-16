@@ -1,0 +1,35 @@
+# Changelog
+
+## v22 – December 2026
+
+- Seven hidden caves with daily treasure
+- Dungeon floors are more than twice as large, with themed rooms, pools, jars and rune stones
+- The arena is round, with stands, a crowd, banners and fire jets
+- The Fair with four small games
+- The Goals window moved to the J key. G drinks a mana potion again, as before v21
+
+## v21 – December 2026
+
+- Every creature has its own power, and red tiles warn before a strong attack
+- Three regions in the south: Amber Valley, Glowcap Hollow and the Dragon Coast
+- Travelers, traders at the camps and more animals
+- Goals window: weekly goals, region mastery, five world tiers, trophies
+
+## v20 – December 2026
+
+- Three high level regions in the far east
+- Items stay on the ground until you pick them up, and loot is rarer
+- Potions in the corner, powers that grow with use, worn gear visible on the hero
+- Bigger Market Square, storehouse shelves, bags, trophies
+
+## v19 – December 2026
+
+- Girl and headscarf heroes
+- Market buildings with pictures of the goods
+
+## v18 – December 2026
+
+- A world more than twice as big, travel stones, horses, day and night, weather
+- New music and a new title screen
+
+Older versions are in the [commit history](https://github.com/axmedooo/runeveil/commits/main).
