@@ -4,23 +4,27 @@ A real-time pixel-art dungeon RPG that runs in your browser, alone or online wit
 
 **[Play now](https://axmedooo.github.io/runeveil/)** · [All features](docs/FEATURES.md) · [Changelog](CHANGELOG.md)
 
-![The world map with its 20 regions](docs/images/worldmap.png)
+![The world map with its 31 regions](docs/images/worldmap.png)
 
 | | |
 | --- | --- |
 | ![The village and its market](docs/images/village.png) | ![Amber Valley](docs/images/amber.png) |
+| ![The castle of the Crimson Court](docs/images/crimson.png) | ![The Gladiator Sands](docs/images/gladiator.png) |
+| ![The Jade Terraces](docs/images/jade.png) | ![Blade Storm, the ultimate attack of the sword](docs/images/ultimate.png) |
 | ![Blossom Valley](docs/images/blossom.png) | ![The Forgotten City in the Deepway](docs/images/deepway.png) |
 | ![The Void Gardens](docs/images/void.png) | ![The round arena with its crowd](docs/images/arena.png) |
 | ![A hidden cave](docs/images/cave.png) | ![A lava room in the Inferno Halls](docs/images/dungeon.png) |
 
 ## What is in the game
 
-- **A big open world**: 20 regions with their own creatures, champions, weather and music, plus horses and travel stones
+- **A big open world**: 31 regions, from level 1 to level 250, with their own creatures, champions, weather and music, plus horses and travel stones
 - **The Deepway**: a second world under the first one, with six connected lands, shortcuts to the surface, five seals and one door that should stay closed
-- **Secrets to find**: 26 lost relics, treasure maps with a red cross, sleeping stones and 14 hidden caves
+- **Secrets to find**: 26 lost relics, treasure maps with a red cross, sleeping stones and 17 hidden caves
 - **An endless dungeon**: 6 underground worlds with themed rooms, secret chambers and a boss every 5 floors
 - **The Arena**: wave after wave of creatures in front of a cheering crowd
 - **Creatures with their own powers**: they pounce, dig, steal, split and hide in their shells
+- **Ultimate attacks**: every weapon has one, paid with mana
+- **A growing village**: a garden, an inn, a museum, a town hall with projects, and an event every 20 minutes
 - **4 classes, gear you can see on your hero**, armor sets, crafting, pets and skills that grow when you use them
 - **Long-term goals**: weekly goals, region mastery, 5 world tiers and trophies
 - **The Fair**: four small games of skill
@@ -48,9 +52,11 @@ Choose **Bloodline** under Rules when you create a hero. Death is permanent, but
 | --- | --- |
 | Click | Walk, attack, talk |
 | Q E R | Skills |
+| Y | Ultimate attack |
 | F | Target the nearest enemy |
 | H / G | Health / mana potion |
 | T | Pick up the nearest item |
+| Z X U | Throw a bomb, a frost flask or a smoke bomb |
 | 1-9, 0 | Use a bag item |
 | B / I | Bag |
 | C | Character sheet |

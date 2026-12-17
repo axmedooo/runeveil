@@ -2,6 +2,14 @@
 
 The newest things are at the top. The short version is in the [README](../README.md).
 
+- **Eight lands for high levels**: Crimson Court (Lv 75), Gladiator Sands (Lv 100), Jade Terraces (Lv 125), Golden Hive (Lv 150), Inkwood (Lv 175), Valley of Kings (Lv 200), Titan Forge (Lv 225) and Edge of Time (Lv 250). The road starts behind Skyreach. Each gate opens 20 levels before the level of its land. 24 creatures, such as the Vampire Gladiator and the Clock Wraith, and 8 champions
+- **Ultimate attacks (Y)**: Blade Storm for swords, Thousand Arrows for bows, Falling Star for staffs and Shadow Dance for daggers. One costs almost half of your mana
+- **Training gear** from the Trainer: you hit only a third as hard, but your powers grow 3 or 5 times faster. The shield trains defense and health
+- **Fair fights at every level**: creatures hit less often, and from level 30 one hit can only take a part of your health
+- **Three lands in the south**: Mirror Flats, Gloomhold Moor and Skyreach, with creatures, champions and a hidden cave in each
+- **A much bigger village**: a garden where plants grow in real time, an inn, a museum for defeated champions, curios in closed boxes, the tinker, and a town hall with projects that stay forever
+- **World events** every 20 minutes: Golden Hour, Great Hunt, Star Shower, Blood Moon, Titan and Village Festival. They pay festival tokens for the stall next to the stage
+- **Things to throw**: bomb (Z), frost flask (X) and smoke bomb (U)
 - **Six far lands**: Blossom Valley (Lv 11-12), Sunken Kingdom (Lv 18-19), Coral Isles (Lv 21-22), Clockwork Ruins (Lv 30-31), Giants' Graveyard (Lv 34-35) and Void Gardens (Lv 39-40), each with its own landscape, landmark, trader, song and four creatures
 - **The Deepway**: a second world under the ground. A ladder in the Whisperwood leads to the Root Halls; from there you can walk to the Glimmer Lake, the Crystal Halls, the Forgotten City, the Magma Heart and the Last Silence. The map fills in as you explore, and every ladder you climb opens a shortcut
 - **Five seals and a door**: the champions of the Deepway guard five seals. Together they open the Sealed Hall, where something wakes up once a week

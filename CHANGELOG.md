@@ -1,5 +1,18 @@
 # Changelog
 
+## v24 – December 2026
+
+- Eight lands for high levels: Crimson Court (75), Gladiator Sands (100), Jade Terraces (125), Golden Hive (150), Inkwood (175), Valley of Kings (200), Titan Forge (225) and Edge of Time (250), with 24 new creatures and 8 champions. Gates open at the right level
+- An ultimate attack for every weapon, paid with mana: Blade Storm, Thousand Arrows, Falling Star and Shadow Dance (Y key)
+- Training sword, bow, staff, dagger and shield: weak in a fight, but your powers grow much faster
+- Mirror Flats, Gloomhold Moor and Skyreach, with new creatures, champions and three caves
+- The village is much bigger: garden, inn, museum, town hall, curios and the tinker
+- World events every 20 minutes, three titans, a festival stall and a few secrets nobody explains
+- Bombs, frost flasks and smoke bombs
+- Creatures hit less often, and from level 30 one hit can only take a part of your health
+- Potions heal more when you have a lot of health
+- Fixed: a sleeping stone, a relic or a cave could be missing in some worlds; errors for villagers while you are in the arena
+
 ## v23 – December 2026
 
 - The world is twice as large: Blossom Valley, Sunken Kingdom, Coral Isles, Clockwork Ruins, Giants' Graveyard and Void Gardens, with 24 new creatures
