@@ -1,5 +1,11 @@
 # Changelog
 
+## v25.1 – December 2026
+
+- The game runs much smoother: the ground and the maps are no longer drawn again for every picture
+- The short freezes in the open world are gone
+- Fast screens (120 or 144 Hz) no longer make the game work twice as hard
+
 ## v25 – December 2026
 
 - Three new lands: Lavender Hills (50), Shipwreck Bay (65) and Alchemy Gardens (85), with 9 new creatures, 3 champions and 3 songs. They fill the gap between Skyreach and the Crimson Court
