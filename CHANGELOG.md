@@ -1,5 +1,11 @@
 # Changelog
 
+## v25.2 – December 2026
+
+- The game now draws as often as your screen can show: up to 144 pictures a second on a 144 Hz screen instead of 60. Attacks, effects and creatures keep the same speed.
+- Walking is even: no more tiny stop on every tile.
+- The ground is renewed in small parts, and creatures you cannot see are no longer drawn.
+
 ## v25.1 – December 2026
 
 - The game runs much smoother: the ground and the maps are no longer drawn again for every picture
