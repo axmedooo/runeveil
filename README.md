@@ -4,23 +4,26 @@ A real-time pixel-art dungeon RPG that runs in your browser, alone or online wit
 
 **[Play now](https://axmedooo.github.io/runeveil/)** · [All features](docs/FEATURES.md) · [Changelog](CHANGELOG.md)
 
-![The round arena with its crowd](docs/images/arena.png)
+![The world map with its 20 regions](docs/images/worldmap.png)
 
 | | |
 | --- | --- |
 | ![The village and its market](docs/images/village.png) | ![Amber Valley](docs/images/amber.png) |
+| ![Blossom Valley](docs/images/blossom.png) | ![The Forgotten City in the Deepway](docs/images/deepway.png) |
+| ![The Void Gardens](docs/images/void.png) | ![The round arena with its crowd](docs/images/arena.png) |
 | ![A hidden cave](docs/images/cave.png) | ![A lava room in the Inferno Halls](docs/images/dungeon.png) |
 
 ## What is in the game
 
-- **A big open world**: 14 regions with their own creatures, champions, weather and music, plus horses and travel stones
+- **A big open world**: 20 regions with their own creatures, champions, weather and music, plus horses and travel stones
+- **The Deepway**: a second world under the first one, with six connected lands, shortcuts to the surface, five seals and one door that should stay closed
+- **Secrets to find**: 26 lost relics, treasure maps with a red cross, sleeping stones and 14 hidden caves
 - **An endless dungeon**: 6 underground worlds with themed rooms, secret chambers and a boss every 5 floors
 - **The Arena**: wave after wave of creatures in front of a cheering crowd
 - **Creatures with their own powers**: they pounce, dig, steal, split and hide in their shells
 - **4 classes, gear you can see on your hero**, armor sets, crafting, pets and skills that grow when you use them
 - **Long-term goals**: weekly goals, region mastery, 5 world tiers and trophies
 - **The Fair**: four small games of skill
-- **Hidden places**: 8 secret caves in the wilds
 - **Works as an app** on computers, tablets and phones. Solo games also work without internet
 
 ## Play with friends

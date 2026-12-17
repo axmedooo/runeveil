@@ -2,14 +2,21 @@
 
 The newest things are at the top. The short version is in the [README](../README.md).
 
-- **Seven new hidden caves** next to the Smugglers' Grotto. Look for cracked, sparkling rocks in the wilds. Each cave has its own look, creatures and a treasure that fills up again every day
+- **Six far lands**: Blossom Valley (Lv 11-12), Sunken Kingdom (Lv 18-19), Coral Isles (Lv 21-22), Clockwork Ruins (Lv 30-31), Giants' Graveyard (Lv 34-35) and Void Gardens (Lv 39-40), each with its own landscape, landmark, trader, song and four creatures
+- **The Deepway**: a second world under the ground. A ladder in the Whisperwood leads to the Root Halls; from there you can walk to the Glimmer Lake, the Crystal Halls, the Forgotten City, the Magma Heart and the Last Silence. The map fills in as you explore, and every ladder you climb opens a shortcut
+- **Five seals and a door**: the champions of the Deepway guard five seals. Together they open the Sealed Hall, where something wakes up once a week
+- **Lost relics**: one is hidden in every land, 26 in all, in a different place for every hero. A soft ringing tells you when one is close. The collection makes you stronger for good
+- **Treasure maps**: an old drawing with a red cross. Find the place in the world and dig
+- **Sleeping stones**: wake all four before the first one falls asleep again
+- **Six more hidden caves**, 14 in all
+- **Seven hidden caves** next to the Smugglers' Grotto. Look for cracked, sparkling rocks in the wilds. Each cave has its own look, creatures and a treasure that fills up again every day
 - **A bigger, prettier underground**: floors are more than twice as large, with round halls, caves, lava and water pools, libraries, graves, columns, jars to break and rune stones to solve
 - **A new arena**: a round arena with stands, a cheering crowd, banners, a royal box, six looks and fire jets in the floor
 - **The Fair**: Archery, Rune Memory, Horse Race and Catch the Moles, in the village and in Amberton. Medals and 3 prizes a day for each game
 - **Every creature has its own power**: 21 powers such as pounce, web, burrow, hard shell, rage, theft and splitting. Red tiles warn you first. The bestiary (K) explains each one
 - **A world 45% bigger**: Amber Valley (Lv 8-9) with the village Amberton, Glowcap Hollow (Lv 14-15) and the Dragon Coast (Lv 27-28), with 12 new creatures, landmarks and 3 songs
 - **More life**: travelers on the roads, traders at the camps, deer, butterflies, fireflies, leaping fish and flocks of birds
-- **Goals (J)**: weekly goals, mastery of 14 regions, 5 world tiers and 62 trophies
+- **Goals (J)**: weekly goals, mastery of every region, 5 world tiers and 76 trophies
 - **Three high level regions** in the far east: Blightmire (Lv 16-17), Stormreach (Lv 19-20) and Starfall Crater (Lv 23-24), with 12 new creatures, landmarks, weather and music
 - **You choose what to take**: walking over an item leaves it there. Press T, click it, or use the list at the side. Coins and diamonds are still collected. Auto pick up can be turned on in the bag
 - **Put things where you want**: choose a tile, or pull an item out of the bag with the mouse. Things on the ground fade away after a while

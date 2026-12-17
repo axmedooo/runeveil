@@ -1,5 +1,14 @@
 # Changelog
 
+## v23 – December 2026
+
+- The world is twice as large: Blossom Valley, Sunken Kingdom, Coral Isles, Clockwork Ruins, Giants' Graveyard and Void Gardens, with 24 new creatures
+- The Deepway: six connected lands under the ground with 21 new creatures, five seals and a secret boss that returns every week
+- Secrets: 26 lost relics, treasure maps, sleeping stones and six more hidden caves
+- Balance: strong creatures are dangerous again, levels above 5 take longer, the deep floors give less gold, and dodge, critical chance and lifesteal have a limit (45%, 70%, 22%)
+- Champions and bosses are bigger than other creatures
+- The village loads faster, and names on the world map no longer cover each other on phones
+
 ## v22 – December 2026
 
 - Seven hidden caves with daily treasure
