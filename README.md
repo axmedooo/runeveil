@@ -12,21 +12,23 @@ A real-time pixel-art dungeon RPG that runs in your browser, alone or online wit
 | ![The Lavender Hills](docs/images/lavender.png) | ![Shipwreck Bay](docs/images/shipwreck.png) |
 | ![The castle of the Crimson Court](docs/images/crimson.png) | ![The Gladiator Sands](docs/images/gladiator.png) |
 | ![The Jade Terraces](docs/images/jade.png) | ![Blade Storm, the ultimate attack of the sword](docs/images/ultimate.png) |
+| ![The harbor of the village](docs/images/harbor.png) | ![The Dreamwood](docs/images/dreamwood.png) |
+| ![The Dragon Spine](docs/images/dragonspine.png) | ![The Veil](docs/images/veil.png) |
 | ![Blossom Valley](docs/images/blossom.png) | ![The Forgotten City in the Deepway](docs/images/deepway.png) |
 | ![The Void Gardens](docs/images/void.png) | ![The round arena with its crowd](docs/images/arena.png) |
 | ![A hidden cave](docs/images/cave.png) | ![A lava room in the Inferno Halls](docs/images/dungeon.png) |
 
 ## What is in the game
 
-- **A big open world**: 34 regions, from level 1 to level 250, with their own creatures, champions, weather and music, plus horses and travel stones
+- **A big open world**: 40 regions, from level 1 to level 275, with their own creatures, champions, weather and music, plus horses and travel stones. Click the map and your hero walks there
 - **The Deepway**: a second world under the first one, with six connected lands, shortcuts to the surface, five seals and one door that should stay closed
-- **Secrets to find**: 26 lost relics, treasure maps with a red cross, sleeping stones and 17 hidden caves
+- **Secrets to find**: 26 lost relics, treasure maps with a red cross, sleeping stones, whispering stones, a door that moves every day and 23 hidden caves
 - **An endless dungeon**: 6 underground worlds with themed rooms, secret chambers and a boss every 5 floors
-- **The Arena**: wave after wave of creatures in front of a cheering crowd
+- **The Arena**: wave after wave of creatures in front of a cheering crowd, with twists, champions, ranks and a daily challenge
 - **Creatures with their own powers**: they pounce, dig, steal, split and hide in their shells
 - **Ultimate attacks**: every weapon has one, paid with mana
-- **A growing village**: a garden, an inn, a museum, a town hall with projects, and an event every 20 minutes
-- **4 classes, gear you can see on your hero**, armor sets, crafting, pets and skills that grow when you use them
+- **A growing village**: a garden, an inn, a museum, a town hall with projects, a harbor, a ranch, and an event every 20 minutes
+- **4 classes, gear you can see on your hero**, armor sets, crafting, 12 pets, 14 horses and skills that grow when you use them
 - **Long-term goals**: weekly goals, region mastery, 5 world tiers and trophies
 - **The Fair**: four small games of skill
 - **Works as an app** on computers, tablets and phones. Solo games also work without internet

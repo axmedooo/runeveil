@@ -2,6 +2,14 @@
 
 The newest things are at the top. The short version is in the [README](../README.md).
 
+- **The far east**: Lost Carnival (Lv 35), Rune Highlands (Lv 42), Dreamwood (Lv 57), Pearl Abyss (Lv 95), Dragon Spine (Lv 140) and The Veil (Lv 275), with 18 creatures, 6 champions and 6 hidden caves
+- **A map you can use**: zoom with the wheel or two fingers, click a place and your hero walks there. Land you have not seen is dark. Where you have been, the map shows shops, creatures, travel stones and what is still hidden
+- **Mysteries**: six whispering stones, a wandering door that stands in another land every day, sealed relics, strange things with one use, and an egg that knocks back
+- **Harbor and ranch**: ships that sail in real time and come back with cargo, a telescope, fishing on the quay, a race around the village, a paddock and a garden for your pets
+- **14 horses and 12 pets**: special horses must be earned, horses become your friends and get saddles, pets eat, grow to level 10 and some only come from eggs
+- **New gear**: 12 weapons with a power of their own, 12 new weapon types, 3 armors, 3 armor sets and bags with 36 and 42 places
+- **Ten events**: also the egg hunt, veil rifts, race day and big catch, with a reward road that counts every festival token you ever won
+- **A larger arena**: twists on every third wave, three champions, six ranks, arena marks with their own shop, and a challenge of the day
 - **Lands between level 50 and 85**: Lavender Hills (Lv 50, behind the Gloomhold Moor), Shipwreck Bay (Lv 65, behind Skyreach) and Alchemy Gardens (Lv 85, west of the Lavender Hills), with 9 creatures and 3 champions such as the Kraken
 - **Levels that grow with you**: every level takes longer than the one before. About 50 creatures of your own level at level 10, 260 at level 50 and 410 at level 100. Champions, bosses, elites and quests give more
 - **Eight lands for high levels**: Crimson Court (Lv 75), Gladiator Sands (Lv 100), Jade Terraces (Lv 125), Golden Hive (Lv 150), Inkwood (Lv 175), Valley of Kings (Lv 200), Titan Forge (Lv 225) and Edge of Time (Lv 250). The road starts in Shipwreck Bay. Each gate opens 20 levels before the level of its land. 24 creatures, such as the Vampire Gladiator and the Clock Wraith, and 8 champions

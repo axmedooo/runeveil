@@ -1,5 +1,19 @@
 # Changelog
 
+## v26 – December 2026
+
+- Six new lands in the far east: Lost Carnival (35), Rune Highlands (42), Dreamwood (57), Pearl Abyss (95), Dragon Spine (140) and The Veil (275), with 18 creatures, 6 champions and 6 caves
+- The world map: zoom, drag, click a place and walk there. Places show up when you have explored them
+- A bigger village: harbor with ships, telescope and oddities shop, a ranch with a race, a paddock and a garden for pets
+- 14 horses with friendship and saddles, 12 pets with levels, and mystery eggs
+- 12 weapons with a power, new weapons, armors and sets, bags with 36 and 42 places, sealed relics and strange things
+- Events: four new ones, a new board and a reward road with ten gifts
+- The arena is much larger: twists, champions, ranks, a shop and a daily challenge
+- Choosing a hero: man or woman, each with three looks
+- Fixed: ten houses in the village were invisible but blocked the way
+- Fixed: in online games the world could be too large to send, and friends stayed behind after the arena or the Deepway. The world is now sent at half the size
+- Fixed: villagers could stand inside a fence, and the small map covered the full screen button on small phones
+
 ## v25.2 – December 2026
 
 - The game now draws as often as your screen can show: up to 144 pictures a second on a 144 Hz screen instead of 60. Attacks, effects and creatures keep the same speed.
