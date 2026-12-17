@@ -2,6 +2,16 @@
 
 The newest things are at the top. The short version is in the [README](../README.md).
 
+- **The Grand Bazaar**: a square with 12 stalls, a fountain and a wanted board south-west of the village
+  - Rent a stall for 1, 3, 8 or 24 hours with diamonds from the game, put up to 8 things on it and choose the price
+  - Other players in your world can buy from it. Townspeople buy too, at fair prices, even while the game is closed. Nothing is lost when the time is over
+  - Three traveling merchants bring new goods every 3 hours, and one deal of the day
+  - The wanted board: three people look for something every day and pay well
+- **Playing together**: a chat window with history, whispers and quick phrases that everybody reads in their own language, a players window (O), travel to a friend, an invite link, mute, and the leader can remove a player. You can open your world or join one in the middle of a game
+- **The last east**: Thunder Peaks (Lv 110), Glass Desert (Lv 160), Mammoth Tundra (Lv 185), Obsidian Citadel (Lv 210), Sky Gardens (Lv 300) and The Hollow Sun (Lv 325), with 18 creatures, 6 champions and 6 hidden caves
+- **The broken crown**: one piece is hidden in every land of the last east. The whole crown makes you stronger for good
+- **More gear**: 8 more weapons with a power, 8 new weapon types, 2 armors, 2 sets for high levels and a bag with 48 places
+- **Nine new songs**: the bazaar, the harbor, the six new lands and the fights with champions
 - **The far east**: Lost Carnival (Lv 35), Rune Highlands (Lv 42), Dreamwood (Lv 57), Pearl Abyss (Lv 95), Dragon Spine (Lv 140) and The Veil (Lv 275), with 18 creatures, 6 champions and 6 hidden caves
 - **A map you can use**: zoom with the wheel or two fingers, click a place and your hero walks there. Land you have not seen is dark. Where you have been, the map shows shops, creatures, travel stones and what is still hidden
 - **Mysteries**: six whispering stones, a wandering door that stands in another land every day, sealed relics, strange things with one use, and an egg that knocks back
@@ -110,7 +120,7 @@ The newest things are at the top. The short version is in the [README](../README
 - **New stats**: Move Speed, Spell Power and Arrow Power on gear, perks, runes and elixirs
 - **Loot cards** show a picture of every item you find
 - Levelling takes more effort now, and low-level creatures give less XP
-- **Online co-op** for up to 4 players with room codes, party panel, chat bubbles and revive beside your party
+- **Online co-op** for up to 8 players with room codes, party panel, chat bubbles and revive beside your party
 - **Hero creator**: name, 3 looks, 12 outfits, 4 classes (Knight, Archer, Mage, Rogue)
 - **Village hub**: Merchant (buy/sell), Trainer (skills), Smith (upgrades up to +10), Sage (quests), Tamer (pets), Alchemist, Jeweler, Weaponmaster, Diamond Keeper, Stash, healing fountain, waypoint portal
 - **Skills with mana**: 3 per class on Q / E / R

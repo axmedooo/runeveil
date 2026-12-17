@@ -1,10 +1,10 @@
 # Runeveil
 
-A real-time pixel-art dungeon RPG that runs in your browser, alone or online with up to 4 players. In English and Turkish.
+A real-time pixel-art dungeon RPG that runs in your browser, alone or online with up to 8 players. In English and Turkish.
 
 **[Play now](https://axmedooo.github.io/runeveil/)** · [All features](docs/FEATURES.md) · [Changelog](CHANGELOG.md)
 
-![The world map with its 34 regions](docs/images/worldmap.png)
+![The world map with its 46 regions](docs/images/worldmap.png)
 
 | | |
 | --- | --- |
@@ -18,11 +18,17 @@ A real-time pixel-art dungeon RPG that runs in your browser, alone or online wit
 | ![The Void Gardens](docs/images/void.png) | ![The round arena with its crowd](docs/images/arena.png) |
 | ![A hidden cave](docs/images/cave.png) | ![A lava room in the Inferno Halls](docs/images/dungeon.png) |
 
+| | |
+| --- | --- |
+| ![The Grand Bazaar](docs/images/bazaar.png) | ![The Sky Gardens](docs/images/sky.png) |
+| ![The Glass Desert](docs/images/glass.png) | ![The Obsidian Citadel](docs/images/citadel.png) |
+
 ## What is in the game
 
-- **A big open world**: 40 regions, from level 1 to level 275, with their own creatures, champions, weather and music, plus horses and travel stones. Click the map and your hero walks there
+- **A big open world**: 46 regions, from level 1 to level 325, with their own creatures, champions, weather and music, plus horses and travel stones. Click the map and your hero walks there
 - **The Deepway**: a second world under the first one, with six connected lands, shortcuts to the surface, five seals and one door that should stay closed
-- **Secrets to find**: 26 lost relics, treasure maps with a red cross, sleeping stones, whispering stones, a door that moves every day and 23 hidden caves
+- **Secrets to find**: 26 lost relics, treasure maps with a red cross, sleeping stones, whispering stones, a door that moves every day a broken crown in six pieces and 29 hidden caves
+- **The Grand Bazaar**: rent a stall with diamonds you found, put your own things on it and set the price. Friends buy from you, and the townspeople too, even while you are away
 - **An endless dungeon**: 6 underground worlds with themed rooms, secret chambers and a boss every 5 floors
 - **The Arena**: wave after wave of creatures in front of a cheering crowd, with twists, champions, ranks and a daily challenge
 - **Creatures with their own powers**: they pounce, dig, steal, split and hide in their shells
@@ -40,8 +46,10 @@ A real-time pixel-art dungeon RPG that runs in your browser, alone or online wit
 **Private room:**
 
 1. One player chooses **Play online**, then **Open a room**. The game shows a 5-letter room code.
-2. Friends choose **Play online**, then **Join a friend**, and type the code (up to 4 players).
-3. The party shares one world, XP and loot. Press **Enter** to chat.
+2. Friends choose **Play online**, then **Join a friend**, and type the code (up to 8 players).
+3. The party shares one world, XP and loot. Press **Enter** to chat and **O** to see who is playing.
+
+You can also open your world, or join one, in the middle of a game: press **O**. The players window has an invite link that opens the game with the code already filled in. From there you can travel to a friend, whisper, mute somebody, or, as the leader, remove a player.
 
 Players connect directly to each other (WebRTC, through the free PeerJS service), so no account is needed. The host should keep the game open.
 
@@ -69,6 +77,7 @@ Choose **Bloodline** under Rules when you create a hero. Death is permanent, but
 | V | Show or hide the small map |
 | Space | Stop, or reel in a fish |
 | Enter | Chat (online) |
+| O | Players, play together |
 | M / N | Sound / music |
 | R / Esc | After death: respawn / title |
 

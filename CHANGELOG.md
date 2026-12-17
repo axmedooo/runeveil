@@ -1,5 +1,18 @@
 # Changelog
 
+## v27 – December 2026
+
+- The Grand Bazaar: rent a stall by the hour with diamonds from the game and sell your own things to other players and to the townspeople, also while you are away
+- Three traveling merchants, a deal of the day and a wanted board
+- Online: a chat window with history, whispers and quick phrases in the language of the reader, a players window (O), travel to a friend, invite links, mute and remove. You can open or join a world in the middle of a game
+- Online: players far away from each other get much less data, so walking apart stays smooth
+- Six new lands in the last east: Thunder Peaks (110), Glass Desert (160), Mammoth Tundra (185), Obsidian Citadel (210), Sky Gardens (300) and The Hollow Sun (325), with 18 creatures, 6 champions and 6 caves
+- The broken crown: six hidden pieces, and a reward that stays
+- 8 weapons with a power, 8 weapon types, 2 armors, 2 sets and a bag with 48 places
+- Nine new songs, and melodies with longer, softer notes
+- Fixed: people at the harbor stood still
+- Fixed: some names of rings were translated wrongly in Turkish
+
 ## v26 – December 2026
 
 - Six new lands in the far east: Lost Carnival (35), Rune Highlands (42), Dreamwood (57), Pearl Abyss (95), Dragon Spine (140) and The Veil (275), with 18 creatures, 6 champions and 6 caves
