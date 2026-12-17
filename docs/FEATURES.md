@@ -2,7 +2,9 @@
 
 The newest things are at the top. The short version is in the [README](../README.md).
 
-- **Eight lands for high levels**: Crimson Court (Lv 75), Gladiator Sands (Lv 100), Jade Terraces (Lv 125), Golden Hive (Lv 150), Inkwood (Lv 175), Valley of Kings (Lv 200), Titan Forge (Lv 225) and Edge of Time (Lv 250). The road starts behind Skyreach. Each gate opens 20 levels before the level of its land. 24 creatures, such as the Vampire Gladiator and the Clock Wraith, and 8 champions
+- **Lands between level 50 and 85**: Lavender Hills (Lv 50, behind the Gloomhold Moor), Shipwreck Bay (Lv 65, behind Skyreach) and Alchemy Gardens (Lv 85, west of the Lavender Hills), with 9 creatures and 3 champions such as the Kraken
+- **Levels that grow with you**: every level takes longer than the one before. About 50 creatures of your own level at level 10, 260 at level 50 and 410 at level 100. Champions, bosses, elites and quests give more
+- **Eight lands for high levels**: Crimson Court (Lv 75), Gladiator Sands (Lv 100), Jade Terraces (Lv 125), Golden Hive (Lv 150), Inkwood (Lv 175), Valley of Kings (Lv 200), Titan Forge (Lv 225) and Edge of Time (Lv 250). The road starts in Shipwreck Bay. Each gate opens 20 levels before the level of its land. 24 creatures, such as the Vampire Gladiator and the Clock Wraith, and 8 champions
 - **Ultimate attacks (Y)**: Blade Storm for swords, Thousand Arrows for bows, Falling Star for staffs and Shadow Dance for daggers. One costs almost half of your mana
 - **Training gear** from the Trainer: you hit only a third as hard, but your powers grow 3 or 5 times faster. The shield trains defense and health
 - **Fair fights at every level**: creatures hit less often, and from level 30 one hit can only take a part of your health

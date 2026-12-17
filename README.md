@@ -4,11 +4,12 @@ A real-time pixel-art dungeon RPG that runs in your browser, alone or online wit
 
 **[Play now](https://axmedooo.github.io/runeveil/)** · [All features](docs/FEATURES.md) · [Changelog](CHANGELOG.md)
 
-![The world map with its 31 regions](docs/images/worldmap.png)
+![The world map with its 34 regions](docs/images/worldmap.png)
 
 | | |
 | --- | --- |
 | ![The village and its market](docs/images/village.png) | ![Amber Valley](docs/images/amber.png) |
+| ![The Lavender Hills](docs/images/lavender.png) | ![Shipwreck Bay](docs/images/shipwreck.png) |
 | ![The castle of the Crimson Court](docs/images/crimson.png) | ![The Gladiator Sands](docs/images/gladiator.png) |
 | ![The Jade Terraces](docs/images/jade.png) | ![Blade Storm, the ultimate attack of the sword](docs/images/ultimate.png) |
 | ![Blossom Valley](docs/images/blossom.png) | ![The Forgotten City in the Deepway](docs/images/deepway.png) |
@@ -17,7 +18,7 @@ A real-time pixel-art dungeon RPG that runs in your browser, alone or online wit
 
 ## What is in the game
 
-- **A big open world**: 31 regions, from level 1 to level 250, with their own creatures, champions, weather and music, plus horses and travel stones
+- **A big open world**: 34 regions, from level 1 to level 250, with their own creatures, champions, weather and music, plus horses and travel stones
 - **The Deepway**: a second world under the first one, with six connected lands, shortcuts to the surface, five seals and one door that should stay closed
 - **Secrets to find**: 26 lost relics, treasure maps with a red cross, sleeping stones and 17 hidden caves
 - **An endless dungeon**: 6 underground worlds with themed rooms, secret chambers and a boss every 5 floors

@@ -1,5 +1,12 @@
 # Changelog
 
+## v25 – December 2026
+
+- Three new lands: Lavender Hills (50), Shipwreck Bay (65) and Alchemy Gardens (85), with 9 new creatures, 3 champions and 3 songs. They fill the gap between Skyreach and the Crimson Court
+- New experience rules: what a creature gives depends on its level, and every level takes longer than the one before
+- One reward is at most a third of a level, and quests pay by your own level
+- The small map fits better on phones
+
 ## v24 – December 2026
 
 - Eight lands for high levels: Crimson Court (75), Gladiator Sands (100), Jade Terraces (125), Golden Hive (150), Inkwood (175), Valley of Kings (200), Titan Forge (225) and Edge of Time (250), with 24 new creatures and 8 champions. Gates open at the right level
