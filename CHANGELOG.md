@@ -1,5 +1,13 @@
 # Changelog
 
+## v29 – December 2026
+
+- Every kind of gear has its own picture for each tier, from Common to the new Mythic tier, also on the stands of the Showcase and on the weapon racks
+- Legendary weapons have a power; Legendary armor, helmets and boots have a guard power. Mythic gear has two
+- New Legendary shields, helmets, boots and necklaces, and a Tower Shield
+- Artisan Row on the south road: Enchanter, Mythic Forge, Salvage and a daily Showcase
+- Online: look at a friend's gear, and six feelings that everybody near you can see
+
 ## v28 – December 2026
 
 - Gear has a level: stronger weapons, staffs, helmets and armor can be worn from level 5, 15, 25, 35 and so on. You can keep, store and sell them before

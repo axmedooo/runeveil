@@ -2,6 +2,16 @@
 
 The newest things are at the top. The short version is in the [README](../README.md).
 
+- **Five tiers you can see**: Common, Rare, Epic, Legendary and Mythic gear each have their own picture, drawn for every kind of thing: sword, axe, hammer, bow, staff, dagger, plate, light armor, shield, helmet, boots, ring and necklace
+  - Epic, Legendary and Mythic things glow in the bag; a Legendary or Mythic weapon shines in your hand, and Mythic gear leaves a red glow at your feet
+  - Every Legendary weapon has a power (fire, stun, burn, double hits, cold, chain, mana, finishing blows, healing on kills or extra gold). Legendary armor, helmets and boots have a guard power: thorns, healing, less damage or a last stand once a minute
+  - Mythic gear has two powers and stronger numbers
+- **Artisan Row**, on the south road of the village:
+  - **Enchanter**: change the power of a Legendary or Mythic thing, or wake an Epic thing up as Legendary, for gold and Boss Cores
+  - **Mythic Forge**: from level 30, three Legendary things of one kind become one Mythic thing that keeps their best numbers
+  - **Salvage**: take gear apart for gold; Legendary things give a Boss Core, Mythic things four
+  - **Showcase**: six pieces at your level on stands, two of them Legendary, new every day
+- **Online**: look at a friend's gear from the players window, and show a feeling over your head (love, laugh, cheer, dance, look, sleepy) from the chat window
 - **Gear with a level**: every weapon, armor, helmet, pair of boots, ring and necklace you find has a level: 5, 15, 25, 35 and on in steps of ten. The bag, the shops and the stalls show it in red while your level is too low
   - You can still keep it, put it in the stash or sell it at your own stall
   - Training gear and gear you already wear keep working

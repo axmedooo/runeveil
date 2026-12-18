@@ -22,7 +22,8 @@ A real-time pixel-art dungeon RPG that runs in your browser, alone or online wit
 | --- | --- |
 | ![The Grand Bazaar](docs/images/bazaar.png) | ![The Sky Gardens](docs/images/sky.png) |
 | ![The Glass Desert](docs/images/glass.png) | ![The Obsidian Citadel](docs/images/citadel.png) |
-| ![Festival Beach](docs/images/beach.png) | |
+| ![Festival Beach](docs/images/beach.png) | ![Artisan Row](docs/images/artisans.png) |
+| ![Gear from Common to Mythic](docs/images/gear.png) | |
 
 ## What is in the game
 
@@ -30,6 +31,8 @@ A real-time pixel-art dungeon RPG that runs in your browser, alone or online wit
 - **The Deepway**: a second world under the first one, with six connected lands, shortcuts to the surface, five seals and one door that should stay closed
 - **Secrets to find**: 26 lost relics, treasure maps with a red cross, sleeping stones, whispering stones, a door that moves every day a broken crown in six pieces and 29 hidden caves
 - **The Grand Bazaar**: rent a stall with diamonds you found, put your own things on it and set the price. Friends buy from you, and the townspeople too, even while you are away
+- **Gear you can tell apart**: every sword, axe, hammer, bow, staff, dagger, shield, armor, helmet, pair of boots, ring and necklace has its own picture for Common, Rare, Epic, Legendary and the new Mythic tier. Legendary and Mythic gear carries powers
+- **Artisan Row**: the Enchanter, the Mythic Forge, the Salvage bench and a Showcase with new pieces every day, on the south road of the village
 - **Gear with a level**: stronger swords, bows, staffs, helmets and armor need level 5, 15, 25, 35 and so on. You can find, store and sell them earlier, and wear them when you are ready
 - **Festival Beach**: a stage with a bard, a carousel, a big wheel and food carts east of the harbor, and a waiting yard in front of the arena
 - **An endless dungeon**: 6 underground worlds with themed rooms, secret chambers and a boss every 5 floors
