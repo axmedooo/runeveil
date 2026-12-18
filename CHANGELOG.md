@@ -1,5 +1,15 @@
 # Changelog
 
+## v28 – December 2026
+
+- Gear has a level: stronger weapons, staffs, helmets and armor can be worn from level 5, 15, 25, 35 and so on. You can keep, store and sell them before
+- Festival Beach: the village grows to the east with a stage, a carousel, a big wheel, food carts and a song of its own
+- A waiting yard in front of the arena, with benches and a board with your records
+- Fixed: the music played once and then stayed almost silent in the Bazaar and at the harbor
+- Fixed: the music did not come back after the computer slept or the tab was hidden
+- Fixed: the travel stone of the Bazaar stood behind a stall and could not be used. It now stands at the Bazaar gate
+- Fixed: toads and leeches lived on the road between the Bazaar and the harbor
+
 ## v27 – December 2026
 
 - The Grand Bazaar: rent a stall by the hour with diamonds from the game and sell your own things to other players and to the townspeople, also while you are away

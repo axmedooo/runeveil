@@ -2,6 +2,11 @@
 
 The newest things are at the top. The short version is in the [README](../README.md).
 
+- **Gear with a level**: every weapon, armor, helmet, pair of boots, ring and necklace you find has a level: 5, 15, 25, 35 and on in steps of ten. The bag, the shops and the stalls show it in red while your level is too low
+  - You can still keep it, put it in the stash or sell it at your own stall
+  - Training gear and gear you already wear keep working
+- **Festival Beach**: the beach east of the harbor is part of the village now. A bridge over the river, a stage with a bard, a carousel (one festival token a day), a big wheel, food carts that fill HP or MP for 25 gold, and its own song
+- **The arena yard**: benches, lamps and a board with your best waves in front of the arena gate
 - **The Grand Bazaar**: a square with 12 stalls, a fountain and a wanted board south-west of the village
   - Rent a stall for 1, 3, 8 or 24 hours with diamonds from the game, put up to 8 things on it and choose the price
   - Other players in your world can buy from it. Townspeople buy too, at fair prices, even while the game is closed. Nothing is lost when the time is over
