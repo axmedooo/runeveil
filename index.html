@@ -1681,7 +1681,7 @@ function flushTall(cx,cy,town,W,H){if(!town){TALL.length=0;return;}
  const sh=(x,y,w,q)=>{X.fillStyle='rgba(10,16,14,0.28)';X.beginPath();X.ellipse(x,y,w,q,0,0,7);X.fill();};
  for(const t of TALL){const s=Math.sin(frame/46+t[4]*0.8+t[5]*0.5);sh(t[2]+9,t[3]+14,8,3);const c=treeCv(t[0],t[1]);if(t[0]==='cactus'||t[0]==='dead'){X.drawImage(c,t[2]-4,t[3]-18);continue;}X.drawImage(c,0,20,24,14,t[2]-4,t[3]+2,24,14);X.drawImage(c,0,0,24,20,t[2]-4+(s>0.55?0.5:s<-0.55?-0.5:0),t[3]-18,24,20);}TALL.length=0;
  if(!bigMap()||WCAVE)return;const lit=DAY>0.35?1:0;for(const h of HOUS){const px=h[0]*T-cx-5,py=h[1]*T-cy-16;if(px>W||py>H+30||px<-160||py<-110)continue;X.drawImage(houseCv(h,lit),px,py);for(let i=0;i<5;i++){const k=(frame/150+i/5)%1;X.fillStyle='rgba(225,225,228,'+(0.3*(1-k)).toFixed(3)+')';X.beginPath();X.arc(px+h[2]*16-10+Math.sin(k*5+i)*3+k*9,py-1-k*26,1.5+k*4.5,0,7);X.fill();}}
- for(const b of BIGS){const c=bigCv(b),px=b[1]*T-cx,py=(b[2]+b[4])*T-cy-c.height;if(px>W+20||py>H+80||px<-c.width-40||py<-c.height-20)continue;sh(px+c.width/2,py+c.height-1,c.width*0.5,6);X.drawImage(c,px,py);if(b[0]==='vol'){X.save();X.globalCompositeOperation='lighter';glow(px+c.width/2,py+14,44+Math.sin(frame/20)*5,'o',0.55);X.restore();for(let i=0;i<8;i++){const k=(frame/260+i/8)%1;X.fillStyle='rgba(70,62,68,'+(0.5*(1-k)).toFixed(3)+')';X.beginPath();X.arc(px+c.width/2+Math.sin(i*2+k*4)*6+k*34,py+10-k*70,6+k*15,0,7);X.fill();}if(frame%9===0)pushP({x:px+cx+c.width/2+R(-8,8),y:py+cy+12,vx:(Math.random()-0.5)*1.6,vy:-1.8-Math.random(),life:R(30,55),c:Math.random()<0.5?'#ffb53c':'#ff6b3a'});}}}
+ for(const b of BIGS){if(!BCVS[b[0]]){const bw=b[3]*16,bh=b[4]*16+30,qx=b[1]*T-cx,qy=(b[2]+b[4])*T-cy-bh;if(qx>W+120||qy>H+200||qx<-bw-160||qy<-bh-120)continue;}const c=bigCv(b),px=b[1]*T-cx,py=(b[2]+b[4])*T-cy-c.height;if(px>W+20||py>H+80||px<-c.width-40||py<-c.height-20)continue;sh(px+c.width/2,py+c.height-1,c.width*0.5,6);X.drawImage(c,px,py);if(b[0]==='vol'){X.save();X.globalCompositeOperation='lighter';glow(px+c.width/2,py+14,44+Math.sin(frame/20)*5,'o',0.55);X.restore();for(let i=0;i<8;i++){const k=(frame/260+i/8)%1;X.fillStyle='rgba(70,62,68,'+(0.5*(1-k)).toFixed(3)+')';X.beginPath();X.arc(px+c.width/2+Math.sin(i*2+k*4)*6+k*34,py+10-k*70,6+k*15,0,7);X.fill();}if(frame%9===0)pushP({x:px+cx+c.width/2+R(-8,8),y:py+cy+12,vx:(Math.random()-0.5)*1.6,vy:-1.8-Math.random(),life:R(30,55),c:Math.random()<0.5?'#ffb53c':'#ff6b3a'});}}}
 // --- soft light pictures, made once ---
 const GLW={};
 function glowCv(k){if(!GLW[k]){const c=GLW[k]=mkCv(64,64),g=c.getContext('2d'),q=g.createRadialGradient(32,32,1,32,32,32),m=k==='o'?'255,150,60':k==='t'?'110,230,210':k==='y'?'255,215,130':k==='b'?'150,200,255':'0,0,0';q.addColorStop(0,'rgba('+m+',1)');q.addColorStop(0.45,'rgba('+m+','+(k==='k'?0.72:0.4)+')');q.addColorStop(1,'rgba('+m+',0)');g.fillStyle=q;g.fillRect(0,0,64,64);}return GLW[k];}
@@ -2234,7 +2234,7 @@ const V20D=[['planter',38,24,1],['planter',42,24,1],['planter',33,25,1],['plante
  for(const i of [...flowers]){const x=i%MW,y=(i-x)/MW;if(inPlz(x,y))flowers.delete(i);}
  for(const v of VIL)for(let t=0;t<90&&(map[v.y][v.x]===1||featAt(v.x,v.y));t++)place(v,R(31,49),R(25,38));
  fov();if(NET==='host')netMap();};}
-function wDelF2(x,y){const f=featAt(x,y);if(f)feats.splice(feats.indexOf(f),1);}
+function wDelF2(x,y){const f=featAt(x,y);if(!f)return;const ok=FIX&&FIA===feats&&FIN===feats.length;feats.splice(feats.indexOf(f),1);if(ok){FIN--;FIL=FIN?feats[FIN-1]:null;const k=f.y*4096+f.x;if(FIX.get(k)===f){FIX.delete(k);for(const g of feats)if(g.x===f.x&&g.y===f.y){FIX.set(k,g);break;}}}}
 // ===== v20: powers that grow when you use them (Tab), and worn gear you can see on the hero =====
 Object.assign(SKN,{melee:'Sword',dist:'Bow',magic:'Magic',dagger:'Dagger',def:'Defense',mana:'Mana',vital:'Health'});
 skObj=function(){const S=P.sk||(P.sk={});for(const k of ['melee','dist','magic','def','mana','vital'])if(!S[k])S[k]={l:1,x:0};if(!S.dagger)S.dagger=P.cls==='rogue'?{l:S.melee.l,x:S.melee.x}:{l:1,x:0};return S;};
@@ -3210,7 +3210,7 @@ sky24:{bpm:96,ch:[[53,57,60],[55,59,62],[52,55,59],[57,60,64]],mel:[84,0,81,0,79
 const CH24=[[8,240,15],[86,236,15],[40,207,14],[104,240,27],[186,238,27],[160,243,28],[206,240,44],[284,242,45],[282,209,44],[92,209,15]];
 const CAMP24=[[58,220,'q'],[124,224,'n'],[228,216,'j']];
 function far24(){const G=(x,y,c)=>{WGR[y*MW+x]=c;};
- const deco=(d,x,y,s,ex)=>{if(!wIn(x,y)||map[y][x]!==0||featAt(x,y)||itemAt(x,y))return;flowers.delete(y*MW+x);const f=Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{});feats.push(f);FIX=null;return f;};
+ const deco=(d,x,y,s,ex)=>{if(!wIn(x,y)||map[y][x]!==0||featAt(x,y)||itemAt(x,y))return;flowers.delete(y*MW+x);const f=Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{});feats.push(f);return f;};
  const isl=(x,y)=>vn(x/7,y/7,33)>0.6;const del=new Set();
  for(let y=200;y<253;y++)for(let x=0;x<MW;x++){const z=zoneOf(x,y),g=S24L[z];if(!g)continue;del.add(y*MW+x);flowers.delete(y*MW+x);const n=vn(x/7,y/7,15),r=Math.random();G(x,y,g);if(!wIn(x,y)){map[y][x]=1;continue;}
   if(z==='q'&&vn(x/10,y/8,19)>0.56){G(x,y,'m');map[y][x]=0;continue;}
@@ -3338,9 +3338,9 @@ const gates24=[[18,37],[18,38],[89,37],[89,38],[57,12],[58,12],[51,63],[52,63]];
 function town24(){
  const at=(x,y)=>y*MW+x,G=(x,y,c)=>{WGR[at(x,y)]=c;},free=(x,y)=>inV24(x,y)&&map[y][x]===0&&!featAt(x,y)&&!itemAt(x,y)&&!(P.x===x&&P.y===y);
  const open=(x,y,c)=>{if(houses.has(at(x,y)))return;map[y][x]=0;flowers.delete(at(x,y));if(c)G(x,y,c);};
- const block=(x0,y0,w,h)=>{for(let y=y0;y<y0+h;y++)for(let x=x0;x<x0+w;x++){wDelF2(x,y);FIX=null;map[y][x]=1;houses.add(at(x,y));flowers.delete(at(x,y));}};
- const add=(d,x,y,s,ex)=>{if(!free(x,y))return null;const f=Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{});feats.push(f);FIX=null;flowers.delete(at(x,y));return f;};
- const road=(x0,y0,x1,y1)=>{for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++)if(!inPlz(x,y)&&!houses.has(at(x,y))){const f=featAt(x,y);if(f&&f.k==='deco'&&!['arena','agate','arw'].includes(f.d)){wDelF2(x,y);FIX=null;}if(!featAt(x,y))open(x,y,WGR[at(x,y)]==='w'||WGR[at(x,y)]==='b'?'b':'6');}};
+ const block=(x0,y0,w,h)=>{for(let y=y0;y<y0+h;y++)for(let x=x0;x<x0+w;x++){wDelF2(x,y);map[y][x]=1;houses.add(at(x,y));flowers.delete(at(x,y));}};
+ const add=(d,x,y,s,ex)=>{if(!free(x,y))return null;const f=Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{});feats.push(f);flowers.delete(at(x,y));return f;};
+ const road=(x0,y0,x1,y1)=>{for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++)if(!inPlz(x,y)&&!houses.has(at(x,y))){const f=featAt(x,y);if(f&&f.k==='deco'&&!['arena','agate','arw'].includes(f.d)){wDelF2(x,y);}if(!featAt(x,y))open(x,y,WGR[at(x,y)]==='w'||WGR[at(x,y)]==='b'?'b':'6');}};
  for(const h of HV24)block(h[0],h[1],h[2],h[3]);for(const b of VB24)block(b[1],b[2],b[3],b[4]);
  // the canal
  for(let y=13;y<=62;y++)for(let x=82;x<=83;x++){wDelF2(x,y);map[y][x]=1;G(x,y,'w');flowers.delete(at(x,y));}FIX=null;
@@ -3348,10 +3348,10 @@ function town24(){
  for(let y=56;y<=61;y++)for(let x=39;x<=67;x++)if(Math.min(x-39,67-x)+Math.min(y-56,61-y)>=1)open(x,y,'6');
  for(const y of [21,22,37,38,54,55])for(const x of [82,83]){map[y][x]=0;G(x,y,'b');}
  // shops
- for(const k in SH24){const s=SH24[k];block(s.x-1,s.y-2,3,3);const f={k:'npc',role:k,spr:s.spr,x:s.x,y:s.y,name:s.n};if(s.tint)f.tint=s.tint;if(s.o)f.o=s.o;map[s.y][s.x]=0;houses.delete(at(s.x,s.y));feats.push(f);FIX=null;for(let x=s.x-1;x<=s.x+1;x++){const g=featAt(x,s.y+1);if(g&&g.k==='deco')wDelF2(x,s.y+1);open(x,s.y+1,'6');}}
+ for(const k in SH24){const s=SH24[k];block(s.x-1,s.y-2,3,3);const f={k:'npc',role:k,spr:s.spr,x:s.x,y:s.y,name:s.n};if(s.tint)f.tint=s.tint;if(s.o)f.o=s.o;map[s.y][s.x]=0;houses.delete(at(s.x,s.y));feats.push(f);for(let x=s.x-1;x<=s.x+1;x++){const g=featAt(x,s.y+1);if(g&&g.k==='deco')wDelF2(x,s.y+1);open(x,s.y+1,'6');}}
  for(const q of [['hall24','TOWN HALL',48,19,'hero','','g3'],['inn24','INN',66,19,'hero','','t8'],['mus24','MUSEUM',33,19,'sage','#7fe0ff'],['board24','EVENTS',49,57,'','']]){const f={k:'npc',role:q[0],name:q[1],x:q[2],y:q[3],spr:q[4]};if(q[5])f.tint=q[5];if(q[6])f.o=q[6];wDelF2(q[2],q[3]);FIX=null;map[q[3]][q[2]]=0;feats.push(f);}FIX=null;
  // garden: soil beds with a fence around
- for(let y=24;y<=32;y++)for(let x=19;x<=25;x++){const f=featAt(x,y);if(f){wDelF2(x,y);FIX=null;}map[y][x]=0;flowers.delete(at(x,y));}
+ for(let y=24;y<=32;y++)for(let x=19;x<=25;x++){const f=featAt(x,y);if(f){wDelF2(x,y);}map[y][x]=0;flowers.delete(at(x,y));}
  PLOT24.forEach((p,i)=>{G(p[0],p[1],'7');feats.push({k:'deco',d:'plot24',solid:1,x:p[0],y:p[1],i:i});});FIX=null;
  for(let x=19;x<=25;x++){if(x!==22&&x!==23)add('fence',x,24,1);add('fence',x,33,1);}add('hive24',26,31,1);add('hive24',26,33,1);
  // orchard
@@ -3771,7 +3771,7 @@ function hi25(){const ZA=new Array(MW*MH),zAt=(x,y)=>ZA[y*MW+x]||(ZA[y*MW+x]=zon
  for(let y=1;y<MH-1;y++)for(let x=y<HY0-4?290:1;x<MW-1;x++){const z=zAt(x,y);if(hzI(z)<0)continue;let e=0;for(const d of [[1,0],[-1,0],[0,1],[0,-1],[1,1],[-1,-1],[1,-1],[-1,1],[2,0],[-2,0],[0,2],[0,-2]]){const a=x+d[0],b=y+d[1];if(wIn(a,b)&&zAt(a,b)!==z)e=Math.max(e,Math.abs(d[0])>1||Math.abs(d[1])>1?1:2);}if(e===2||e&&Math.random()<0.4)wCliff(x,y);}
  for(let x=1;x<291;x++)for(let y=HY0-5;y<HY0+3;y++)if(wIn(x,y)&&hzI(zoneOf(x,y))<0&&hzI(zoneOf(x,y+1))>=0)wCliff(x,y);
  const road=(a,b,z,c)=>{let x=a[0],y=a[1],n=0;while((x!==b[0]||y!==b[1])&&n++<300){for(const d of [[0,0],[1,0],[0,1]]){const u=x+d[0],v=y+d[1],f=wIn(u,v)&&featAt(u,v);if(wIn(u,v)&&zoneOf(u,v)===z&&!HM.includes(WGR[v*MW+u])&&!(f&&(f.d==='way'||f.k==='npc')))wClear(u,v,c===HG[hzI(z)]&&WGR[v*MW+u]===HR[hzI(z)]?0:c);}const dx=b[0]-x,dy=b[1]-y;if(dy===0||dx!==0&&Math.random()<Math.abs(dx)/(Math.abs(dx)+Math.abs(dy)))x+=Math.sign(dx);else y+=Math.sign(dy);}};
- const deco=(d,x,y,s,ex)=>{if(!wIn(x,y)||map[y][x]!==0||featAt(x,y)||itemAt(x,y))return;feats.push(Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{}));FIX=null;};
+ const deco=(d,x,y,s,ex)=>{if(!wIn(x,y)||map[y][x]!==0||featAt(x,y)||itemAt(x,y))return;feats.push(Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{}));};
  road([255,229],[252,HY0-7],'p','4');road([130,218],[150,HY0-7],'o','d');
  const GP=HGT.map((s,g)=>{for(let i=-9;i<10;i++){const x=s[0]+(s[2]?0:i*DX26(g)),y=s[1]+(s[2]?i:0);if(zoneOf(x,y)===HZ[g])return{x:x,y:y,dx:s[2]?0:DX26(g),dy:s[2]?1:0};}return null;});
  HZ.forEach((z,i)=>{const o=HXY[i],C=[o[0]+36,o[1]+26],g=GP[i],nx=GP[HEX[i]],rd=HR[i];road([g.x+g.dx*5,g.y+g.dy*5],C,z,rd);if(nx)road(C,[nx.x-nx.dx*6,nx.y-nx.dy*6],z,rd);const b=HBIG[i],f=[b[1]+(b[3]>>1),b[2]+b[4]+1];
@@ -4132,8 +4132,8 @@ const inBox=(b,x,y)=>x>=b[0]&&y>=b[1]&&x<=b[2]&&y<=b[3];
 VB24.push(['barn26',85,23,6,4],['ship26',60,75,8,2]);
 Object.assign(SH24,{dock26:{x:57,y:67,n:'HARBOR',c:'#2f6f9e',spr:'hero',o:'r9',g:['ship26i','fish26','coin','ship26i','fish26']},odd26:{x:74,y:67,n:'ODDITIES',c:'#5a3a7a',spr:'sage',tint:'#c58aff',g:['relic26','egg26i','relic26','whisp26','egg26i']}});set24(0);
 const EVC=[];
-function harbor26(){const at=(x,y)=>y*MW+x,clr=(x,y)=>{const f=featAt(x,y);if(f&&f.k==='deco'&&!['way','obel','relic','shaft','beacon'].includes(f.d)&&!/light/.test(f.d||'')){wDelF2(x,y);FIX=null;}},open=(x,y,c)=>{if(houses.has(at(x,y)))return;clr(x,y);if(featAt(x,y)&&solidF(featAt(x,y)))return;map[y][x]=0;flowers.delete(at(x,y));if(c)WGR[at(x,y)]=c;},
- add=(d,x,y,s,ex)=>{if(featAt(x,y)||houses.has(at(x,y)))return null;const f=Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{});feats.push(f);FIX=null;flowers.delete(at(x,y));return f;},block=(x0,y0,w,h)=>{for(let y=y0;y<y0+h;y++)for(let x=x0;x<x0+w;x++){clr(x,y);map[y][x]=1;houses.add(at(x,y));flowers.delete(at(x,y));}};
+function harbor26(){const at=(x,y)=>y*MW+x,clr=(x,y)=>{const f=featAt(x,y);if(f&&f.k==='deco'&&!['way','obel','relic','shaft','beacon'].includes(f.d)&&!/light/.test(f.d||'')){wDelF2(x,y);}},open=(x,y,c)=>{if(houses.has(at(x,y)))return;clr(x,y);if(featAt(x,y)&&solidF(featAt(x,y)))return;map[y][x]=0;flowers.delete(at(x,y));if(c)WGR[at(x,y)]=c;},
+ add=(d,x,y,s,ex)=>{if(featAt(x,y)||houses.has(at(x,y)))return null;const f=Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{});feats.push(f);flowers.delete(at(x,y));return f;},block=(x0,y0,w,h)=>{for(let y=y0;y<y0+h;y++)for(let x=x0;x<x0+w;x++){clr(x,y);map[y][x]=1;houses.add(at(x,y));flowers.delete(at(x,y));}};
  // the quay and the piers
  for(let y=64;y<=67;y++)for(let x=55;x<=88;x++){if(houses.has(at(x,y)))continue;const f=featAt(x,y);if(f&&f.d==='pond'||x>74&&'cr'.includes(WGR[at(x,y)]))open(x,y,'s');}for(let x=53;x<=87;x++){open(x,68,'6');open(x,69,'b');open(x,70,'b');}for(let y=62;y<=67;y++){open(53,y,'6');open(54,y,'6');}
  for(const x0 of [58,68,78])for(let y=71;y<=77;y++){open(x0,y,'b');open(x0+1,y,'b');}for(const x of [70,80])for(let y=76;y<=77;y++){open(x,y,'b');open(x+1,y,'b');}
@@ -4148,7 +4148,7 @@ function harbor26(){const at=(x,y)=>y*MW+x,clr=(x,y)=>{const f=featAt(x,y);if(f&
  for(let x=89;x<=91;x++)for(let y=21;y<=22;y++)open(x,y,'6');for(let y=23;y<=36;y++)open(84,y,'6');for(let x=85;x<=91;x++)for(let y=27;y<=28;y++)open(x,y,'6');
  for(let x=85;x<=91;x++){if(x!==87&&x!==88)add('fence',x,29,1);add('fence',x,36,1);}for(let y=30;y<=35;y++){add('fence',85,y,1);add('fence',91,y,1);}
  add('pad26',88,33,0);add('trough26',86,35,1);add('hay',90,30,1);add('hay',91,26,1);add('hay',91,25,1);add('lamp',91,28,1);add('rflag26',84,38,0);
- {wDelF2(88,27);FIX=null;feats.push({k:'npc',role:'ranch26',spr:'hero',o:'p10',name:'RANCH',x:88,y:27});}
+ {wDelF2(88,27);feats.push({k:'npc',role:'ranch26',spr:'hero',o:'p10',name:'RANCH',x:88,y:27});}
  // the garden of the pets
  for(let y=39;y<=43;y++)for(let x=85;x<=91;x++){clr(x,y);open(x,y,'v');}for(let x=85;x<=91;x++)add('fence',x,39,1);for(const x of [85,86,89,90,91])add('fence',x,43,1);for(let y=40;y<=42;y++){add('fence',85,y,1);add('fence',91,y,1);}add('pen26',88,41,0);add('ball26d',90,41,0);
  FIX=null;VIL=VIL.filter(v=>map[v.y][v.x]===0&&!solidF(featAt(v.x,v.y))&&!(v.x>84&&v.x<92&&v.y>38&&v.y<44));ents=ents.filter(e=>!inBox(HB26,e.x,e.y)&&!inBox(RB26,e.x,e.y));const N=['Marin','Deniz','Koray','Ada','Kemal'];for(const n of N)for(let t=0;t<60;t++){const x=R(55,86),y=R(68,76);if(map[y][x]!==0||featAt(x,y)||VIL.some(o=>o.x===x&&o.y===y))continue;const v={name:n,out:OUT[n==='Deniz'||n==='Ada'?pick(['g','p','t'])+R(0,11):pick(['','m','r'])+R(0,11)],face:1,chat:null};place(v,x,y);VIL.push(v);break;}
@@ -4420,8 +4420,8 @@ VLINES.push('Lady Thorn bows before every fight. Do not bow back.','They made th
 const BZ27=[16,64,50,79],ST27P=[[18,67],[23,67],[28,67],[33,67],[41,67],[46,67],[18,76],[24,76],[30,76],[36,76],[42,76],[47,76]],TR27={2:0,5:1,8:2},HR27=[[1,1],[3,3],[8,7],[24,18]],SLN27=8;
 const CO27=['#c8405a','#3f7fc0','#4f9a4a','#d8983a','#8a5ac0','#2f9a94','#d8663a','#b84a90','#6a7ad0'];
 {const _z=zoneOf;zoneOf=function(x,y){if(y>=64&&y<=79&&x>=16&&x<=50&&!OLD24&&floor===0&&!AR&&!WCAVE&&MW===GW)return'v';return _z(x,y);};}
-function bazaar27(){const at=(x,y)=>y*MW+x,keep=f=>f&&(f.d==='way'||f.d==='obel'||f.d==='shaft'||f.k==='npc'),clr=(x,y)=>{const f=featAt(x,y);if(f&&!keep(f)){wDelF2(x,y);FIX=null;}},open=(x,y,c)=>{if(houses.has(at(x,y))){houses.delete(at(x,y));}clr(x,y);flowers.delete(at(x,y));if(keep(featAt(x,y)))return;map[y][x]=0;WGR[at(x,y)]=c;},
- add=(d,x,y,s,ex)=>{if(featAt(x,y)||houses.has(at(x,y)))return;feats.push(Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{}));FIX=null;};
+function bazaar27(){const at=(x,y)=>y*MW+x,keep=f=>f&&(f.d==='way'||f.d==='obel'||f.d==='shaft'||f.k==='npc'),clr=(x,y)=>{const f=featAt(x,y);if(f&&!keep(f)){wDelF2(x,y);}},open=(x,y,c)=>{if(houses.has(at(x,y))){houses.delete(at(x,y));}clr(x,y);flowers.delete(at(x,y));if(keep(featAt(x,y)))return;map[y][x]=0;WGR[at(x,y)]=c;},
+ add=(d,x,y,s,ex)=>{if(featAt(x,y)||houses.has(at(x,y)))return;feats.push(Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{}));};
  // the paved square stands on the water, the way from the village goes through the hedge
  for(let y=64;y<=78;y++)for(let x=16;x<=50;x++)open(x,y,y===78||x===16?'b':'6');
  for(let y=59;y<=63;y++)for(let x=36;x<=38;x++)if(!houses.has(at(x,y)))open(x,y,'6');
@@ -4741,10 +4741,10 @@ Object.assign(ZSONG,{R:'thun27',S:'glas27',T:'tund27',U:'cita27',V:'skyg27',W:'h
 const FB28=[88,63,106,69];
 {const _z=zoneOf;zoneOf=function(x,y){if(x>=FB28[0]&&x<=FB28[2]&&y>=FB28[1]&&y<=FB28[3]&&floor===0&&!AR&&!WCAVE&&MW===GW&&!OLD24)return'v';return _z(x,y);};}
 function beach28(){if(MW!==GW||OLD24||!map[70])return;const at=(x,y)=>y*MW+x,keep=f=>f&&(['way','obel','shaft','relic','nook'].includes(f.d)||f.k==='npc'),
- clr=(x,y)=>{const f=featAt(x,y);if(f&&!keep(f)){wDelF2(x,y);FIX=null;}},
+ clr=(x,y)=>{const f=featAt(x,y);if(f&&!keep(f)){wDelF2(x,y);}},
  open=(x,y,c)=>{houses.delete(at(x,y));clr(x,y);flowers.delete(at(x,y));if(keep(featAt(x,y)))return;map[y][x]=0;if(c)WGR[at(x,y)]=c;},
  block=(x0,y0,x1,y1)=>{for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){clr(x,y);map[y][x]=1;houses.add(at(x,y));}},
- add=(d,x,y,s,ex)=>{if(featAt(x,y)||houses.has(at(x,y)))return;feats.push(Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{}));FIX=null;};
+ add=(d,x,y,s,ex)=>{if(featAt(x,y)||houses.has(at(x,y)))return;feats.push(Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{}));};
  // sand from the harbor to the dunes, a wooden walk and a bridge over the river mouth
  for(let y=FB28[1];y<=FB28[3];y++)for(let x=FB28[0];x<=FB28[2];x++){const g=WGR[at(x,y)];open(x,y,g==='w'?'b':y>=66&&y<=67?'6':'s');}
  for(let x=FB28[0];x<=FB28[2];x++)for(const y of [62,70])if(WGR[at(x,y)]==='w'&&map[y][x]===0){map[y][x]=1;}
@@ -4968,8 +4968,8 @@ Object.assign(SHOPS,NS29);
 const inRow29=(x,y)=>x>=AR29[0]&&x<=AR29[2]&&y>=AR29[1]&&y<=AR29[3];
 function row29(){if(MW!==GW||OLD24||!map[60])return;const at=(x,y)=>y*MW+x,keep=f=>f&&(['way','obel','shaft','relic','nook'].includes(f.d)||f.k==='npc'),
  foot=new Set();for(const k in NS29){const s=NS29[k];for(let y=s.y-2;y<=s.y;y++)for(let x=s.x-1;x<=s.x+1;x++)foot.add(at(x,y));}
- const clr=(x,y)=>{const f=featAt(x,y);if(f&&!keep(f)){wDelF2(x,y);FIX=null;}},
-  add=(d,x,y,s,ex)=>{if(featAt(x,y)||houses.has(at(x,y))||foot.has(at(x,y)))return;feats.push(Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{}));FIX=null;};
+ const clr=(x,y)=>{const f=featAt(x,y);if(f&&!keep(f)){wDelF2(x,y);}},
+  add=(d,x,y,s,ex)=>{if(featAt(x,y)||houses.has(at(x,y))||foot.has(at(x,y)))return;feats.push(Object.assign({k:'deco',d:d,solid:s?1:0,x:x,y:y},ex||{}));};
  // only small things are moved away: the ground and the houses around stay as they are
  for(let y=44;y<=50;y++)for(let x=29;x<=36;x++)if(!houses.has(at(x,y))){clr(x,y);if(WGR[at(x,y)]==='8')WGR[at(x,y)]='v';if(map[y][x]===1&&!featAt(x,y))map[y][x]=0;}for(let y=48;y<=50;y++)for(let x=29;x<=42;x++)if(!houses.has(at(x,y))&&x!==39)clr(x,y);for(let y=51;y<=53;y++)for(let x=43;x<=50;x++)if(!houses.has(at(x,y))){clr(x,y);if(map[y][x]===1&&!featAt(x,y)&&WGR[at(x,y)]!=='w')map[y][x]=0;}
  // the shops
@@ -5095,7 +5095,7 @@ Object.assign(SHOPS,NS30);
 {const _g=genTown;genTown=function(...a){for(const k in NS30)delete SHOPS[k];try{return _g(...a);}finally{Object.assign(SHOPS,NS30);}};}
 function town30(){if(MW!==GW||OLD24||!map[60])return;const at=(x,y)=>y*MW+x,keep=f=>f&&(['way','obel','shaft','relic','nook'].includes(f.d)||f.k==='npc');
  for(const k in NS30){const s=NS30[k];
-  for(let y=s.y-2;y<=s.y+1;y++)for(let x=s.x-1;x<=s.x+1;x++){const o=featAt(x,y);if(o&&!keep(o)){wDelF2(x,y);FIX=null;}}
+  for(let y=s.y-2;y<=s.y+1;y++)for(let x=s.x-1;x<=s.x+1;x++){const o=featAt(x,y);if(o&&!keep(o)){wDelF2(x,y);}}
   let f=feats.find(f=>f.k==='npc'&&f.role===k);if(!f){f={k:'npc',role:k,spr:s.spr};if(s.o)f.o=s.o;feats.push(f);}f.x=s.x;f.y=s.y;f.name=s.n;
   for(let y=s.y-2;y<=s.y;y++)for(let x=s.x-1;x<=s.x+1;x++){const i=at(x,y);flowers.delete(i);if(x!==s.x||y!==s.y){const o=featAt(x,y);if(o&&o!==f&&!keep(o))feats.splice(feats.indexOf(o),1);map[y][x]=1;houses.add(i);}}
   if(map[s.y+1][s.x]!==0)map[s.y+1][s.x]=0;

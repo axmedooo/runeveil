@@ -7,6 +7,8 @@
 - New privacy page: privacy.html (English and Turkish).
 - Phones now say "Tap to start" on the title screen.
 - In the app, the HUD and the buttons keep clear of the camera cutout.
+- Starting a game is faster: big structures far away are no longer drawn ahead on the first frame, and building the village no longer throws away its feature index 1,900 times (on a slow phone the wait went from about 6 to 3 seconds).
+- Add ?fps to the address to see a speed counter.
 
 ## v30 – December 2026
 
