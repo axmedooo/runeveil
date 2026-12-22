@@ -1369,7 +1369,7 @@ function toggleFull(){const d=document;if(d.fullscreenElement)d.exitFullscreen()
 {const b=document.getElementById('full');if(!document.documentElement.requestFullscreen)b.classList.add('hide');else b.addEventListener('click',()=>{toggleFull();b.blur();});}
 fit();
 // --- the app: installable, and it opens without internet ---
-if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&location.protocol.startsWith('http')&&!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform()))navigator.serviceWorker.register('sw.js').catch(()=>{});
 let INSTALL=null;
 {const b=document.getElementById('inst'),h=document.getElementById('insth'),app=matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: fullscreen)').matches&&!document.fullscreenElement||navigator.standalone===true;
  const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
@@ -4698,7 +4698,7 @@ sendChat=function(v){const s=cc27(v),c=document.getElementById('chat');c.value='
  const _s=netStop;netStop=function(...a){if(NET)for(const c of conns.values())try{c.close();}catch(e){}if(HC)try{HC.close();}catch(e){}const r=_s(...a);btn27();return r;};}
 // --- the players window ---
 const zn27=o=>{if(floor>0)return'Floor '+floor;if(AR)return'Arena';if(WCAVE)return nice(CAV[WCAVE].n);const z=zoneOf(o.x,o.y);return z==='v'||!WZ[z]?'Runeveil Village':nice(WZ[z].n);},canGo27=o=>{if(floor>0||AR||WCAVE)return true;const z=zoneOf(o.x,o.y);return z==='v'||(P.zs||[]).includes(z);};
-const lnk27=()=>(location.protocol==='file:'?'https://axmedooo.github.io/runeveil/':location.origin+location.pathname)+'?room='+ROOM;
+const lnk27=()=>((location.protocol==='file:'||window.APP30)?'https://axmedooo.github.io/runeveil/':location.origin+location.pathname)+'?room='+ROOM;
 M24.pl27=function(){const B=(k,t,off)=>'<button class="act27"'+(off?' disabled':'')+' data-v24="'+k+'">'+t+'</button>';
  if(!NET){const ok=floor===0&&!AR&&!WCAVE;return '<h3>Play together</h3><p class="muted">Up to 8 players share one world: fight, trade and talk.</p>'+(ok?'<div class="pl27"><div><b>Open my world</b><br><span class="muted">You get a code and a link for your friends.</span></div>'+B('on27:host','OPEN')+'</div><div class="pl27"><div><b>Public world</b><br><span class="muted">Meet other players. Opens one when none is open.</span></div>'+B('on27:pub','JOIN')+'</div><div class="pl27"><div><b>Join a friend</b><br><input id="rc27" maxlength="5" autocomplete="off" placeholder="CODE" style="width:110px;font:inherit;font-size:17px;text-transform:uppercase;background:#0c0912;color:#9be37a;border:1px solid #7a6236;border-radius:3px;padding:6px 8px;margin-top:4px"></div>'+B('on27:join','JOIN')+'</div>':'<p>Go back to the village first.</p>')+'<p class="muted" id="rm27"></p>';}
  const L=[['H',P,1],...[...allies].map(([id,a])=>[id,a,0])],lead=id=>NET==='host'?id==='H':id===('H');
@@ -5117,6 +5117,22 @@ document.addEventListener('click',ev=>{if(!menu||menu.k!=='tail30')return;const 
  TW30=l?outId(l.dataset.w30l,outOf(TW30)):outId(lookOf(TW30),o.dataset.w30o);snd('click');renderMenu();},true);
 {const s=document.createElement('style');s.textContent=`.look30{display:flex;flex-wrap:wrap;gap:6px}.look30 button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 6px;background:#241a38;border:2px solid #4a3a6a;border-radius:3px;color:#e8dcff;font-family:inherit;font-size:12px;cursor:pointer}.look30 button.on{border-color:#ffd34a}.look30 img{width:40px;height:40px;image-rendering:pixelated}.look30 .lks{display:flex;flex-wrap:wrap;gap:6px;width:100%}.look30 .sm img{width:32px;height:32px}
 .col30{display:flex;flex-wrap:wrap;gap:6px}.col30 button{display:flex;align-items:center;gap:6px;padding:6px 9px;background:#241a38;border:2px solid #4a3a6a;border-radius:3px;color:#e8dcff;font-family:inherit;font-size:12px;cursor:pointer}.col30 button.on{border-color:#ffd34a}.col30 i{width:14px;height:14px;border-radius:2px;display:inline-block;border:1px solid #000}`;document.head.appendChild(s);}
+// ===== v31: Runeveil as a store app (Capacitor). The same game; the phone itself keeps it sideways =====
+const APP30=window.APP30=!!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform());
+if(APP30){try{sessionStorage.setItem('up30','1');}catch(e){}document.documentElement.classList.add('app30');
+ const AP=Capacitor.Plugins&&Capacitor.Plugins.App;
+ if(AP){
+  // the back button closes what is open; with nothing open it sends the app to the background
+  AP.addListener('backButton',()=>{const mm=document.getElementById('mm30');if(mm&&!mm.classList.contains('hide')){mm.classList.add('hide');return;}
+   const ch=document.getElementById('chat');if(ch&&document.activeElement===ch){document.activeElement&&document.activeElement.blur&&document.activeElement.blur();ch.classList.add('hide');return;}
+   if(state==='menu'&&menu){if(menu.k!=='perk'&&!LOCKED.includes(menu.k))closeMenu();return;}
+   if(state==='play'||state==='dead'){try{save();}catch(e){}AP.minimizeApp&&AP.minimizeApp();return;}
+   document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));});
+  // quiet in the background, and a save before the phone puts the game to sleep
+  AP.addListener('appStateChange',s=>{try{if(!s.isActive){save();if(AC&&AC.state==='running')AC.suspend();}else if(AC&&AC.state==='suspended'&&!muted)AC.resume();}catch(e){}});
+ }
+ const st=document.createElement('style');st.textContent='html.app30 #inst,html.app30 #insth{display:none!important}';document.head.appendChild(st);
+}
 // ===== v30: Tab opens one window, and a calm phone layout: a stick, one attack button, one "use" button and one menu =====
 window.addEventListener('keydown',ev=>{if(ev.key!=='Tab'||ev.ctrlKey||ev.altKey||ev.metaKey)return;if(ev.target&&/INPUT|TEXTAREA/.test(ev.target.tagName))return;ev.preventDefault();ev.stopImmediatePropagation();if(!P)return;
  if(state==='play'){toggleSkills();return;}
@@ -5189,14 +5205,14 @@ if(MOB30){document.body.classList.add('mob30');try{if(localStorage.getItem('rv_a
  const mb=document.createElement('button');mb.id='mb30';mb.setAttribute('aria-label','Menu');mb.innerHTML='&#9776;';document.body.appendChild(mb);
  const mm=document.createElement('div');mm.id='mm30';mm.className='hide';document.body.appendChild(mm);
  const ENT30=[['&#127890;','Bag',()=>openMenu('bag')],['&#128203;','Hero',()=>openMenu('char')],['&#128170;','Powers',()=>toggleSkills()],['&#127942;','Goals',()=>toggleGoals()],['&#128506;&#65039;','World map',()=>openMenu('wmap')],['&#128101;','Players',()=>openMenu('pl27')],['&#128172;','Chat',()=>{if(NET)openChat();else msg('Chat works in online mode.','#8a7fa0');}],['&#128220;','Log',()=>togglePanel()],['&#128266;','Sound',()=>toggleSound()],['&#127925;','Music',()=>toggleMusic()],['&#9209;&#65039;','Stop',()=>{P.target=null;P.dest=null;}],['&#9974;','Full screen',()=>full30(true)]];
- const drawMM=()=>{mm.innerHTML='<div>'+ENT30.map((e,i)=>'<button data-i="'+i+'">'+e[0]+'<span>'+e[1]+'</span></button>').join('')+'</div>';};
+ const drawMM=()=>{mm.innerHTML='<div>'+ENT30.map((e,i)=>[e,i]).filter(([e])=>!(window.APP30&&e[1]==='Full screen')).map(([e,i])=>e).map((e,i)=>'<button data-i="'+i+'">'+e[0]+'<span>'+e[1]+'</span></button>').join('')+'</div>';};
  mb.addEventListener('click',ev=>{ev.stopPropagation();if(!P)return;if(state==='menu'&&menu&&menu.k!=='perk'&&!LOCKED.includes(menu.k)){closeMenu();return;}if(state!=='play')return;drawMM();mm.classList.remove('hide');});
  mm.addEventListener('click',ev=>{ev.stopPropagation();const b=ev.target.closest('[data-i]');mm.classList.add('hide');if(!b||!P)return;const e=ENT30[+b.dataset.i];if(state==='play'||e[1]==='Full screen'||e[1]==='Sound'||e[1]==='Music')e[2]();});
 
  // sideways
  const rot=document.createElement('div');rot.id='rot30';rot.className='hide';rot.innerHTML='<div class="ph"></div><div>Turn your phone sideways to play.</div><button class="go" id="rg30">Full screen</button><button id="rk30">Play upright</button>';document.body.appendChild(rot);
  let up30=sessionStorage.getItem('up30')==='1';
- window.full30=function(force){const d=document.documentElement;try{if(force||!document.fullscreenElement){const p=d.requestFullscreen?d.requestFullscreen({navigationUI:'hide'}):null;if(p&&p.then)p.then(()=>{try{screen.orientation&&screen.orientation.lock&&screen.orientation.lock('landscape').catch(()=>{});}catch(e){}}).catch(()=>{});}else{try{screen.orientation.lock('landscape').catch(()=>{});}catch(e){}}}catch(e){}};
+ window.full30=function(force){if(window.APP30)return;const d=document.documentElement;try{if(force||!document.fullscreenElement){const p=d.requestFullscreen?d.requestFullscreen({navigationUI:'hide'}):null;if(p&&p.then)p.then(()=>{try{screen.orientation&&screen.orientation.lock&&screen.orientation.lock('landscape').catch(()=>{});}catch(e){}}).catch(()=>{});}else{try{screen.orientation.lock('landscape').catch(()=>{});}catch(e){}}}catch(e){}};
  const chk30=()=>{const port=innerHeight>innerWidth,show=port&&!up30&&!!P&&(state==='play'||state==='menu');rot.classList.toggle('hide',!show);};
  document.getElementById('rg30').addEventListener('click',()=>{full30(true);setTimeout(chk30,600);});
  document.getElementById('rk30').addEventListener('click',()=>{up30=true;sessionStorage.setItem('up30','1');chk30();});

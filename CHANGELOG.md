@@ -1,5 +1,11 @@
 # Changelog
 
+## v31 — ready for the app stores (2026-12-22)
+
+- The game can run as a phone app (Google Play and App Store) from the separate `runeveil-app` project.
+- Inside the app: always sideways, the back button closes windows first, the game saves when the phone hides it, no install or full screen buttons.
+- New privacy page: privacy.html (English and Turkish).
+
 ## v30 – December 2026
 
 - Phones: a stick, one attack button, a Talk button near shops and people, two potion buttons and one menu instead of 14 buttons
