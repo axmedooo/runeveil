@@ -23,7 +23,7 @@ A real-time pixel-art dungeon RPG that runs in your browser, alone or online wit
 | ![The Grand Bazaar](docs/images/bazaar.png) | ![The Sky Gardens](docs/images/sky.png) |
 | ![The Glass Desert](docs/images/glass.png) | ![The Obsidian Citadel](docs/images/citadel.png) |
 | ![Festival Beach](docs/images/beach.png) | ![Artisan Row](docs/images/artisans.png) |
-| ![Gear from Common to Mythic](docs/images/gear.png) | |
+| ![Gear from Common to Mythic](docs/images/gear.png) | ![Runeveil on a phone](docs/images/phone.png) |
 
 ## What is in the game
 
@@ -31,6 +31,8 @@ A real-time pixel-art dungeon RPG that runs in your browser, alone or online wit
 - **The Deepway**: a second world under the first one, with six connected lands, shortcuts to the surface, five seals and one door that should stay closed
 - **Secrets to find**: 26 lost relics, treasure maps with a red cross, sleeping stones, whispering stones, a door that moves every day a broken crown in six pieces and 29 hidden caves
 - **The Grand Bazaar**: rent a stall with diamonds you found, put your own things on it and set the price. Friends buy from you, and the townspeople too, even while you are away
+- **Made for phones too**: a stick to walk, one attack button, a Talk button that shows up next to shops and people, two potion buttons and one menu for the rest. The game asks to turn the phone sideways and draws fewer pixels, so it stays smooth
+- **The Tailor**: change how your hero looks after the start, for gold
 - **Gear you can tell apart**: every sword, axe, hammer, bow, staff, dagger, shield, armor, helmet, pair of boots, ring and necklace has its own picture for Common, Rare, Epic, Legendary and the new Mythic tier. Legendary and Mythic gear carries powers
 - **Artisan Row**: the Enchanter, the Mythic Forge, the Salvage bench and a Showcase with new pieces every day, on the south road of the village
 - **Gear with a level**: stronger swords, bows, staffs, helmets and armor need level 5, 15, 25, 35 and so on. You can find, store and sell them earlier, and wear them when you are ready

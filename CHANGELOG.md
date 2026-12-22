@@ -1,5 +1,12 @@
 # Changelog
 
+## v30 – December 2026
+
+- Phones: a stick, one attack button, a Talk button near shops and people, two potion buttons and one menu instead of 14 buttons
+- Phones: the game asks to turn sideways, and draws fewer pixels so it stays smooth
+- The Tailor: change how your hero looks for gold
+- Fixed: Tab opened the side panel on top of an open window. Tab now only opens or closes the powers window
+
 ## v29 – December 2026
 
 - Every kind of gear has its own picture for each tier, from Common to the new Mythic tier, also on the stands of the Showcase and on the weapon racks

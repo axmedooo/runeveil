@@ -2,6 +2,14 @@
 
 The newest things are at the top. The short version is in the [README](../README.md).
 
+- **Phones**: the phone gets its own layout instead of a crowd of buttons
+  - A stick on the left to walk; tapping the ground still walks there
+  - One sword button that picks the nearest enemy, a Talk / Enter / Take button that only shows when something is next to you, and two potion buttons that pick the right size
+  - Tap the Q, E and R boxes at the bottom to use your powers
+  - One menu button for the bag, hero, powers, goals, map, players, chat, sound and full screen
+  - The game asks to turn the phone sideways (you can still play upright) and draws fewer pixels on a phone, about twice as smooth on a slow one
+  - Auto pick up starts on for phones
+- **The Tailor**, north of the campfire: change your hero's style and colors for 200 gold plus 10 per level. Gear, level and powers stay the same
 - **Five tiers you can see**: Common, Rare, Epic, Legendary and Mythic gear each have their own picture, drawn for every kind of thing: sword, axe, hammer, bow, staff, dagger, plate, light armor, shield, helmet, boots, ring and necklace
   - Epic, Legendary and Mythic things glow in the bag; a Legendary or Mythic weapon shines in your hand, and Mythic gear leaves a red glow at your feet
   - Every Legendary weapon has a power (fire, stun, burn, double hits, cold, chain, mana, finishing blows, healing on kills or extra gold). Legendary armor, helmets and boots have a guard power: thorns, healing, less damage or a last stand once a minute
