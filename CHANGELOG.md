@@ -5,6 +5,8 @@
 - The game can run as a phone app (Google Play and App Store) from the separate `runeveil-app` project.
 - Inside the app: always sideways, the back button closes windows first, the game saves when the phone hides it, no install or full screen buttons.
 - New privacy page: privacy.html (English and Turkish).
+- Phones now say "Tap to start" on the title screen.
+- In the app, the HUD and the buttons keep clear of the camera cutout.
 
 ## v30 – December 2026
 
