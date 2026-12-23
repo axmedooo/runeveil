@@ -1,5 +1,15 @@
 # Changelog
 
+## v32 — a calmer phone screen (2026-12-23)
+
+- Phones: every window has a cross that is always on screen, and the hero log can be closed by touch.
+- Phones: no text talks about keys or the mouse any more, in English and Turkish.
+- Phones: the messages on the left fold away with one tap; a number shows what came in.
+- Phones: the potion buttons show the real potion. The arrow above picks small, medium or large, and the button shows the size it will drink.
+- Phones: no key letters on the skills, no speed counter, and Play together sits next to the menu button.
+- Phones: the menu has a way back to the start screen.
+- The music stops when you leave the page or the browser and goes on when you come back. The hero is saved at that moment.
+
 ## v31 — ready for the app stores (2026-12-22)
 
 - The game can run as a phone app (Google Play and App Store) from the separate `runeveil-app` project.
