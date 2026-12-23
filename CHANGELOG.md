@@ -1,5 +1,24 @@
 # Changelog
 
+## v33 — fairer fights (2026-12-23)
+
+- Phones: walking never opens a window or takes you somewhere. Shops, travel stones, the arena and all other things open when you tap them or press the round button.
+- Phones: no more blue flash when you tap, no marked words and no Google search bar. No accidental zoom.
+- Phones: hold a finger on the ground and the hero keeps walking to it; lift it to stop.
+- Phones: the back button closes the open window first. In play it asks before it leaves the game.
+- New Settings window: sound, music and effect volume, notices, damage numbers, auto pick up, screen shake, button size, full screen and language. On a phone it is in the menu, on a computer behind the cog.
+- Notices for new things, creatures and trophies are one small line and go away after two seconds. The big headlines are smaller too.
+- Online: after a short break in the connection the game connects again by itself, in the same place. Friends do not see you leave.
+- Online: a slow phone no longer falls further and further behind. A room keeps running while its page is in the background.
+- Online: when the leader of an open world leaves, the others meet again in one world.
+- Creatures that are badly hurt run away. In a corner they turn and fight. Bosses, titans and champions never run.
+- Creatures hit less hard (15% less on computers, 28% less on phones), swing less often and notice you later.
+- Creatures drop fewer things and fewer materials.
+- You choose a perk every third level, not every level.
+- The level of gear decides its power: before upgrades, a weapon, armor, helmet or boots of a higher level always beats one of a lower level. Old gear is adjusted when you load your hero.
+- Fixed: a hit with a Legendary or Mythic weapon could stop halfway, and the reward for the kill was lost.
+- Fixed: a creature could stand in a closed place that nobody can walk to.
+
 ## v32 — a calmer phone screen (2026-12-23)
 
 - Phones: every window has a cross that is always on screen, and the hero log can be closed by touch.
